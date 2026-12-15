@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="frosted" data-mode="light" data-motion="full">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AUTOINTEL: AI-powered production disruption prediction and prevention for automobile manufacturing. Predict. Prevent. Produce." />
+    <meta name="theme-color" content="#F5F9FC" />
+    <title>AUTOINTEL | Predict. Prevent. Produce.</title>
+    <script>
+      // Apply saved theme before React loads, so the page never flashes the wrong theme.
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('autointel:preferences') || '{}');
+          var root = document.documentElement;
+          var themes = ['frosted', 'neural', 'arctic', 'night', 'aurora'];
+          var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          var mode = p.mode === 'light' || p.mode === 'dark' ? p.mode : dark ? 'dark' : 'light';
+          root.dataset.theme = themes.indexOf(p.theme) > -1 ? p.theme : 'frosted';
+          root.dataset.mode = mode;
+          root.dataset.motion = p.motion === 'full' || p.motion === 'reduced' ? p.motion : reduce ? 'reduced' : 'full';
+          root.style.colorScheme = mode;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

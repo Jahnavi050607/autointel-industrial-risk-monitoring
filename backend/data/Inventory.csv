@@ -1,0 +1,25 @@
+inventory_id,material_id,material_name,department,available_quantity,minimum_stock_level,reserved_quantity,data_source
+INV-001,MAT-001,Steel Coil,Body Shop,568,213,81,synthetic
+INV-002,MAT-002,Aluminium Sheet,Body Shop,271,130,33,synthetic
+INV-003,MAT-003,Weld Wire,Body Shop,484,203,27,synthetic
+INV-004,MAT-004,Body Panel Set,Body Shop,545,195,82,synthetic
+INV-005,MAT-005,Paint Primer,Paint Shop,223,80,26,synthetic
+INV-006,MAT-006,Base Coat Paint,Paint Shop,418,345,71,synthetic
+INV-007,MAT-007,Clear Coat,Paint Shop,341,232,102,synthetic
+INV-008,MAT-008,Sealant,Paint Shop,45,88,27,synthetic
+INV-009,MAT-009,Engine Block Casting,Engine Assembly,73,148,24,synthetic
+INV-010,MAT-010,Piston Set,Engine Assembly,514,288,36,synthetic
+INV-011,MAT-011,Crankshaft,Engine Assembly,569,355,143,synthetic
+INV-012,MAT-012,Gasket Kit,Engine Assembly,610,213,31,synthetic
+INV-013,MAT-013,Chassis Frame,Chassis,67,145,59,synthetic
+INV-014,MAT-014,Suspension Kit,Chassis,531,210,107,synthetic
+INV-015,MAT-015,Brake Assembly,Chassis,356,119,14,synthetic
+INV-016,MAT-016,Axle Assembly,Chassis,84,147,84,synthetic
+INV-017,MAT-017,Wiring Harness,Electrical,547,208,38,synthetic
+INV-018,MAT-018,ECU Module,Electrical,684,336,196,synthetic
+INV-019,MAT-019,Battery Pack,Electrical,729,393,154,synthetic
+INV-020,MAT-020,Sensor Kit,Electrical,337,230,34,synthetic
+INV-021,MAT-021,Seat Assembly,Final Assembly,266,120,33,synthetic
+INV-022,MAT-022,Dashboard Module,Final Assembly,674,293,165,synthetic
+INV-023,MAT-023,Tyre Set,Final Assembly,387,210,55,synthetic
+INV-024,MAT-024,Glass Kit,Final Assembly,328,166,71,synthetic

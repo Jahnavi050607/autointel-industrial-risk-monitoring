@@ -1,0 +1,222 @@
+/* Looping CSS animations for illustrations. All are switched off in reduced-motion mode. */
+
+@keyframes ai-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ai-spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+@keyframes ai-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+@keyframes ai-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes belt-move {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+@keyframes data-flow {
+  to {
+    stroke-dashoffset: -60;
+  }
+}
+@keyframes car-ride {
+  from {
+    transform: translateX(-160px);
+  }
+  to {
+    transform: translateX(680px);
+  }
+}
+@keyframes arm-lower {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+@keyframes arm-upper {
+  0%,
+  100% {
+    transform: rotate(8deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+}
+@keyframes spark {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+@keyframes scan-sweep {
+  0% {
+    transform: translateX(-120px);
+    opacity: 0;
+  }
+  10%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(640px);
+    opacity: 0;
+  }
+}
+@keyframes ping-soft {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@keyframes critical-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--risk-high-line) 45%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 8px transparent;
+  }
+}
+@keyframes flow-dot {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+@keyframes flow-dot-y {
+  from {
+    top: 0%;
+  }
+  to {
+    top: 100%;
+  }
+}
+@keyframes typing {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.anim-spin {
+  animation: ai-spin 14s linear infinite;
+}
+.anim-spin-slow {
+  animation: ai-spin 28s linear infinite;
+}
+.anim-spin-reverse {
+  animation: ai-spin-reverse 20s linear infinite;
+}
+.anim-breathe {
+  animation: ai-breathe 4.5s ease-in-out infinite;
+}
+.anim-float {
+  animation: ai-float 6s ease-in-out infinite;
+}
+.anim-belt {
+  animation: belt-move 1.2s linear infinite;
+}
+.anim-data {
+  animation: data-flow 2.4s linear infinite;
+}
+.anim-car {
+  animation: car-ride 13s linear infinite;
+}
+.anim-spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spark 1.1s ease-in-out infinite;
+}
+.anim-scan {
+  animation: scan-sweep 6s ease-in-out infinite;
+}
+.anim-ping {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ping-soft 2.2s ease-out infinite;
+}
+.anim-ping-html {
+  animation: ping-soft 2.2s ease-out infinite;
+}
+.anim-critical {
+  animation: critical-pulse 2.4s ease-in-out infinite;
+}
+.anim-blink {
+  animation: blink 1.6s ease-in-out infinite;
+}
+.anim-flow-dot {
+  animation: flow-dot 4s linear infinite;
+}
+.anim-flow-dot-y {
+  animation: flow-dot-y 5s linear infinite;
+}
+.typing-dot {
+  animation: typing 1.2s ease-in-out infinite;
+}
+
+/* SVG rotation helpers: rotate about the element's own box */
+.spin-self {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+html[data-motion='reduced'] *,
+html[data-motion='reduced'] *::before,
+html[data-motion='reduced'] *::after {
+  animation: none !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}

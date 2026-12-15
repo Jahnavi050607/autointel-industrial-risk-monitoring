@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+@import './themes.css';
+@import './animations.css';
+
+/* Dark utilities follow the app's own mode attribute, not only the OS setting. */
+@custom-variant dark (&:where([data-mode='dark'], [data-mode='dark'] *));
+
+/* Map design tokens (CSS variables) to Tailwind utilities: bg-surface, text-ink, border-line ... */
+@theme inline {
+  --font-sans: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+  --color-line: var(--border);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-c1: var(--c1);
+  --color-c2: var(--c2);
+  --color-c3: var(--c3);
+
+  --color-ice: #38bdf8;
+  --color-cyan: #06b6d4;
+  --color-indigo: #6366f1;
+  --color-navy: #0f172a;
+  --color-mist: #f5f9fc;
+  --color-mint: #d1fae5;
+  --color-amber: #fde68a;
+  --color-critical: #fecaca;
+  --color-steel: #cbd5e1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[data-motion='reduced'] {
+    scroll-behavior: auto;
+  }
+  body {
+    @apply font-sans antialiased;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition:
+      background-color 0.4s ease,
+      color 0.4s ease;
+  }
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--c2) 30%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--c2);
+    outline-offset: 3px;
+    border-radius: 10px;
+  }
+}
+
+@layer components {
+  /* Frosted glass surfaces */
+  .glass {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    backdrop-filter: blur(18px) saturate(150%);
+  }
+  .glass-strong {
+    background: var(--surface-strong);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    backdrop-filter: blur(24px) saturate(160%);
+  }
+
+  .bg-brand {
+    background-image: var(--grad);
+  }
+  .text-gradient {
+    background-image: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Small uppercase section labels */
+  .section-label {
+    @apply inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[11px] font-bold tracking-[0.18em] uppercase;
+    color: var(--label);
+    background: color-mix(in srgb, var(--c1) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--c1) 28%, transparent);
+  }
+
+  .icon-tile {
+    @apply grid place-items-center rounded-2xl;
+    background: color-mix(in srgb, var(--c1) 14%, transparent);
+    color: var(--label);
+    border: 1px solid color-mix(in srgb, var(--c1) 24%, transparent);
+  }
+
+  /* Gradient button with a light sweep on hover */
+  .btn-shine {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .btn-shine::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.45) 45%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform 0.8s ease;
+  }
+  .btn-shine:hover::after {
+    transform: translateX(120%);
+  }
+  html[data-motion='reduced'] .btn-shine::after {
+    display: none;
+  }
+
+  /* Risk palette */
+  .risk-low {
+    background: var(--risk-low-bg);
+    color: var(--risk-low-fg);
+  }
+  .risk-medium {
+    background: var(--risk-med-bg);
+    color: var(--risk-med-fg);
+  }
+  .risk-high {
+    background: var(--risk-high-bg);
+    color: var(--risk-high-fg);
+  }
+
+  .field {
+    @apply w-full rounded-2xl px-4 py-3 text-sm outline-none transition;
+    background: var(--surface-strong);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .field::placeholder {
+    color: var(--soft);
+  }
+  .field:focus {
+    border-color: var(--c2);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--c2) 18%, transparent);
+  }
+  .field[aria-invalid='true'] {
+    border-color: var(--risk-high-line);
+  }
+}

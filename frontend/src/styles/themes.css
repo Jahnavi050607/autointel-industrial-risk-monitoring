@@ -1,0 +1,179 @@
+/*
+  AUTOINTEL theme engine
+  - data-theme: frosted | neural | arctic | night | aurora
+  - data-mode : light | dark   ("system" is resolved to one of these in ThemeContext)
+  - data-motion: full | reduced
+  Brand colours come from --c1 / --c2 / --c3, surfaces from the mode, and each theme tints both.
+*/
+
+/* ---------- Base: light ---------- */
+:root {
+  --c1: #38bdf8; /* Ice Blue */
+  --c2: #06b6d4; /* Cyan */
+  --c3: #6366f1; /* AI Indigo */
+  --c4: #8b5cf6; /* Violet */
+  --grad: linear-gradient(120deg, var(--c1) 0%, var(--c2) 45%, var(--c3) 80%, var(--c4) 100%);
+
+  --bg: #f5f9fc;
+  --bg-2: #eaf3fa;
+  --surface: rgba(255, 255, 255, 0.62);
+  --surface-strong: rgba(255, 255, 255, 0.86);
+  --border: rgba(148, 163, 184, 0.3);
+  --text: #0f172a;
+  --muted: #475569;
+  --soft: #64748b;
+  --label: #0284c7;
+  --pattern: rgba(15, 23, 42, 0.055);
+  --blob-1: rgba(56, 189, 248, 0.28);
+  --blob-2: rgba(99, 102, 241, 0.2);
+  --blob-3: rgba(6, 182, 212, 0.18);
+  --steel: #cbd5e1;
+  --steel-dark: #94a3b8;
+  --shadow: 0 10px 40px -14px rgba(15, 23, 42, 0.14), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 24px 60px -20px rgba(15, 23, 42, 0.25);
+  --glow: rgba(56, 189, 248, 0.4);
+
+  --risk-low-bg: #d1fae5;
+  --risk-low-fg: #065f46;
+  --risk-low-line: #10b981;
+  --risk-med-bg: #fde68a;
+  --risk-med-fg: #854d0e;
+  --risk-med-line: #f59e0b;
+  --risk-high-bg: #fecaca;
+  --risk-high-fg: #991b1b;
+  --risk-high-line: #ef4444;
+}
+
+/* ---------- Base: dark ---------- */
+[data-mode='dark'] {
+  --bg: #0a1120;
+  --bg-2: #0f1a2e;
+  --surface: rgba(15, 23, 42, 0.55);
+  --surface-strong: rgba(17, 26, 46, 0.88);
+  --border: rgba(148, 163, 184, 0.16);
+  --text: #e2e8f0;
+  --muted: #a3b1c6;
+  --soft: #7c8ba1;
+  --label: #7dd3fc;
+  --pattern: rgba(148, 163, 184, 0.07);
+  --blob-1: rgba(56, 189, 248, 0.16);
+  --blob-2: rgba(99, 102, 241, 0.16);
+  --blob-3: rgba(6, 182, 212, 0.1);
+  --steel: #334155;
+  --steel-dark: #475569;
+  --shadow: 0 10px 40px -14px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  --shadow-lg: 0 24px 60px -20px rgba(0, 0, 0, 0.7);
+  --glow: rgba(56, 189, 248, 0.3);
+
+  --risk-low-bg: rgba(16, 185, 129, 0.16);
+  --risk-low-fg: #6ee7b7;
+  --risk-med-bg: rgba(245, 158, 11, 0.16);
+  --risk-med-fg: #fcd34d;
+  --risk-high-bg: rgba(239, 68, 68, 0.16);
+  --risk-high-fg: #fca5a5;
+}
+
+/* ---------- 1. Frosted Factory (default) uses the base values ---------- */
+
+/* ---------- 2. Neural Blue ---------- */
+[data-theme='neural'] {
+  --c1: #3b82f6;
+  --c2: #6366f1;
+  --c3: #8b5cf6;
+  --c4: #a855f7;
+}
+[data-theme='neural'][data-mode='light'] {
+  --bg: #f4f6fd;
+  --bg-2: #e9ecfb;
+  --label: #4f46e5;
+  --blob-1: rgba(59, 130, 246, 0.24);
+  --blob-2: rgba(139, 92, 246, 0.2);
+  --blob-3: rgba(99, 102, 241, 0.16);
+}
+[data-theme='neural'][data-mode='dark'] {
+  --bg: #0b0f24;
+  --bg-2: #121838;
+  --surface: rgba(20, 26, 60, 0.55);
+  --label: #a5b4fc;
+  --blob-1: rgba(59, 130, 246, 0.16);
+  --blob-2: rgba(139, 92, 246, 0.18);
+}
+
+/* ---------- 3. Arctic Automation ---------- */
+[data-theme='arctic'] {
+  --c1: #7dd3fc;
+  --c2: #22d3ee;
+  --c3: #14b8a6;
+  --c4: #38bdf8;
+}
+[data-theme='arctic'][data-mode='light'] {
+  --bg: #f7fcfe;
+  --bg-2: #e6f7fb;
+  --surface: rgba(255, 255, 255, 0.7);
+  --label: #0e7490;
+  --blob-1: rgba(125, 211, 252, 0.32);
+  --blob-2: rgba(20, 184, 166, 0.14);
+  --blob-3: rgba(34, 211, 238, 0.2);
+}
+[data-theme='arctic'][data-mode='dark'] {
+  --bg: #061820;
+  --bg-2: #0a2430;
+  --surface: rgba(8, 36, 48, 0.55);
+  --label: #67e8f9;
+  --blob-1: rgba(34, 211, 238, 0.14);
+  --blob-2: rgba(20, 184, 166, 0.12);
+}
+
+/* ---------- 4. Industrial Night (steel tones, calm, not neon) ---------- */
+[data-theme='night'] {
+  --c1: #38bdf8;
+  --c2: #64748b;
+  --c3: #6366f1;
+  --c4: #818cf8;
+  --grad: linear-gradient(120deg, #38bdf8 0%, #6366f1 60%, #818cf8 100%);
+}
+[data-theme='night'][data-mode='light'] {
+  --bg: #eef2f6;
+  --bg-2: #e2e8f0;
+  --surface: rgba(255, 255, 255, 0.66);
+  --label: #334155;
+  --blob-1: rgba(100, 116, 139, 0.18);
+  --blob-2: rgba(99, 102, 241, 0.12);
+  --blob-3: rgba(56, 189, 248, 0.12);
+}
+[data-theme='night'][data-mode='dark'] {
+  --bg: #0b0e14;
+  --bg-2: #121722;
+  --surface: rgba(22, 27, 38, 0.65);
+  --surface-strong: rgba(24, 30, 42, 0.92);
+  --border: rgba(203, 213, 225, 0.12);
+  --label: #cbd5e1;
+  --blob-1: rgba(100, 116, 139, 0.14);
+  --blob-2: rgba(99, 102, 241, 0.1);
+  --blob-3: rgba(56, 189, 248, 0.06);
+}
+
+/* ---------- 5. Aurora Intelligence ---------- */
+[data-theme='aurora'] {
+  --c1: #34d399;
+  --c2: #06b6d4;
+  --c3: #8b5cf6;
+  --c4: #d946ef;
+}
+[data-theme='aurora'][data-mode='light'] {
+  --bg: #f6f8fc;
+  --bg-2: #eef1fb;
+  --label: #7c3aed;
+  --blob-1: rgba(52, 211, 153, 0.2);
+  --blob-2: rgba(139, 92, 246, 0.2);
+  --blob-3: rgba(217, 70, 239, 0.12);
+}
+[data-theme='aurora'][data-mode='dark'] {
+  --bg: #0a0d1c;
+  --bg-2: #12152b;
+  --surface: rgba(22, 20, 50, 0.55);
+  --label: #c4b5fd;
+  --blob-1: rgba(52, 211, 153, 0.12);
+  --blob-2: rgba(139, 92, 246, 0.18);
+  --blob-3: rgba(217, 70, 239, 0.1);
+}

@@ -1,0 +1,1081 @@
+workforce_id,date,department,shift,required_workers,available_workers,absent_workers,data_source
+WF-00001,2026-11-01,Body Shop,Morning,45,43,2,synthetic
+WF-00002,2026-11-01,Body Shop,Evening,49,47,2,synthetic
+WF-00003,2026-11-01,Body Shop,Night,49,48,1,synthetic
+WF-00004,2026-11-01,Paint Shop,Morning,57,54,3,synthetic
+WF-00005,2026-11-01,Paint Shop,Evening,50,46,4,synthetic
+WF-00006,2026-11-01,Paint Shop,Night,32,32,0,synthetic
+WF-00007,2026-11-01,Engine Assembly,Morning,56,54,2,synthetic
+WF-00008,2026-11-01,Engine Assembly,Evening,51,48,3,synthetic
+WF-00009,2026-11-01,Engine Assembly,Night,43,37,6,synthetic
+WF-00010,2026-11-01,Chassis,Morning,40,38,2,synthetic
+WF-00011,2026-11-01,Chassis,Evening,49,45,4,synthetic
+WF-00012,2026-11-01,Chassis,Night,52,51,1,synthetic
+WF-00013,2026-11-01,Electrical,Morning,59,59,0,synthetic
+WF-00014,2026-11-01,Electrical,Evening,49,47,2,synthetic
+WF-00015,2026-11-01,Electrical,Night,48,42,6,synthetic
+WF-00016,2026-11-01,Final Assembly,Morning,54,50,4,synthetic
+WF-00017,2026-11-01,Final Assembly,Evening,42,37,5,synthetic
+WF-00018,2026-11-01,Final Assembly,Night,53,51,2,synthetic
+WF-00019,2026-11-02,Body Shop,Morning,56,56,0,synthetic
+WF-00020,2026-11-02,Body Shop,Evening,50,46,4,synthetic
+WF-00021,2026-11-02,Body Shop,Night,36,32,4,synthetic
+WF-00022,2026-11-02,Paint Shop,Morning,52,48,4,synthetic
+WF-00023,2026-11-02,Paint Shop,Evening,46,43,3,synthetic
+WF-00024,2026-11-02,Paint Shop,Night,45,42,3,synthetic
+WF-00025,2026-11-02,Engine Assembly,Morning,38,36,2,synthetic
+WF-00026,2026-11-02,Engine Assembly,Evening,53,48,5,synthetic
+WF-00027,2026-11-02,Engine Assembly,Night,52,49,3,synthetic
+WF-00028,2026-11-02,Chassis,Morning,40,38,2,synthetic
+WF-00029,2026-11-02,Chassis,Evening,57,56,1,synthetic
+WF-00030,2026-11-02,Chassis,Night,53,49,4,synthetic
+WF-00031,2026-11-02,Electrical,Morning,54,53,1,synthetic
+WF-00032,2026-11-02,Electrical,Evening,56,52,4,synthetic
+WF-00033,2026-11-02,Electrical,Night,45,41,4,synthetic
+WF-00034,2026-11-02,Final Assembly,Morning,58,57,1,synthetic
+WF-00035,2026-11-02,Final Assembly,Evening,53,51,2,synthetic
+WF-00036,2026-11-02,Final Assembly,Night,37,35,2,synthetic
+WF-00037,2026-11-03,Body Shop,Morning,46,43,3,synthetic
+WF-00038,2026-11-03,Body Shop,Evening,50,43,7,synthetic
+WF-00039,2026-11-03,Body Shop,Night,32,29,3,synthetic
+WF-00040,2026-11-03,Paint Shop,Morning,59,56,3,synthetic
+WF-00041,2026-11-03,Paint Shop,Evening,56,49,7,synthetic
+WF-00042,2026-11-03,Paint Shop,Night,37,33,4,synthetic
+WF-00043,2026-11-03,Engine Assembly,Morning,43,42,1,synthetic
+WF-00044,2026-11-03,Engine Assembly,Evening,43,38,5,synthetic
+WF-00045,2026-11-03,Engine Assembly,Night,42,41,1,synthetic
+WF-00046,2026-11-03,Chassis,Morning,38,37,1,synthetic
+WF-00047,2026-11-03,Chassis,Evening,52,46,6,synthetic
+WF-00048,2026-11-03,Chassis,Night,44,43,1,synthetic
+WF-00049,2026-11-03,Electrical,Morning,44,44,0,synthetic
+WF-00050,2026-11-03,Electrical,Evening,56,55,1,synthetic
+WF-00051,2026-11-03,Electrical,Night,45,44,1,synthetic
+WF-00052,2026-11-03,Final Assembly,Morning,47,43,4,synthetic
+WF-00053,2026-11-03,Final Assembly,Evening,56,54,2,synthetic
+WF-00054,2026-11-03,Final Assembly,Night,34,29,5,synthetic
+WF-00055,2026-11-04,Body Shop,Morning,53,53,0,synthetic
+WF-00056,2026-11-04,Body Shop,Evening,54,52,2,synthetic
+WF-00057,2026-11-04,Body Shop,Night,49,44,5,synthetic
+WF-00058,2026-11-04,Paint Shop,Morning,52,49,3,synthetic
+WF-00059,2026-11-04,Paint Shop,Evening,58,53,5,synthetic
+WF-00060,2026-11-04,Paint Shop,Night,51,49,2,synthetic
+WF-00061,2026-11-04,Engine Assembly,Morning,52,51,1,synthetic
+WF-00062,2026-11-04,Engine Assembly,Evening,43,39,4,synthetic
+WF-00063,2026-11-04,Engine Assembly,Night,45,31,14,synthetic
+WF-00064,2026-11-04,Chassis,Morning,42,38,4,synthetic
+WF-00065,2026-11-04,Chassis,Evening,49,47,2,synthetic
+WF-00066,2026-11-04,Chassis,Night,34,32,2,synthetic
+WF-00067,2026-11-04,Electrical,Morning,50,49,1,synthetic
+WF-00068,2026-11-04,Electrical,Evening,55,52,3,synthetic
+WF-00069,2026-11-04,Electrical,Night,38,35,3,synthetic
+WF-00070,2026-11-04,Final Assembly,Morning,46,37,9,synthetic
+WF-00071,2026-11-04,Final Assembly,Evening,54,51,3,synthetic
+WF-00072,2026-11-04,Final Assembly,Night,46,41,5,synthetic
+WF-00073,2026-11-05,Body Shop,Morning,58,53,5,synthetic
+WF-00074,2026-11-05,Body Shop,Evening,46,43,3,synthetic
+WF-00075,2026-11-05,Body Shop,Night,44,42,2,synthetic
+WF-00076,2026-11-05,Paint Shop,Morning,52,50,2,synthetic
+WF-00077,2026-11-05,Paint Shop,Evening,45,40,5,synthetic
+WF-00078,2026-11-05,Paint Shop,Night,43,42,1,synthetic
+WF-00079,2026-11-05,Engine Assembly,Morning,43,41,2,synthetic
+WF-00080,2026-11-05,Engine Assembly,Evening,54,53,1,synthetic
+WF-00081,2026-11-05,Engine Assembly,Night,47,40,7,synthetic
+WF-00082,2026-11-05,Chassis,Morning,44,43,1,synthetic
+WF-00083,2026-11-05,Chassis,Evening,49,46,3,synthetic
+WF-00084,2026-11-05,Chassis,Night,35,33,2,synthetic
+WF-00085,2026-11-05,Electrical,Morning,58,47,11,synthetic
+WF-00086,2026-11-05,Electrical,Evening,42,41,1,synthetic
+WF-00087,2026-11-05,Electrical,Night,45,41,4,synthetic
+WF-00088,2026-11-05,Final Assembly,Morning,58,56,2,synthetic
+WF-00089,2026-11-05,Final Assembly,Evening,42,39,3,synthetic
+WF-00090,2026-11-05,Final Assembly,Night,48,47,1,synthetic
+WF-00091,2026-11-06,Body Shop,Morning,55,53,2,synthetic
+WF-00092,2026-11-06,Body Shop,Evening,40,35,5,synthetic
+WF-00093,2026-11-06,Body Shop,Night,47,42,5,synthetic
+WF-00094,2026-11-06,Paint Shop,Morning,39,35,4,synthetic
+WF-00095,2026-11-06,Paint Shop,Evening,47,46,1,synthetic
+WF-00096,2026-11-06,Paint Shop,Night,45,43,2,synthetic
+WF-00097,2026-11-06,Engine Assembly,Morning,57,57,0,synthetic
+WF-00098,2026-11-06,Engine Assembly,Evening,41,39,2,synthetic
+WF-00099,2026-11-06,Engine Assembly,Night,41,34,7,synthetic
+WF-00100,2026-11-06,Chassis,Morning,38,34,4,synthetic
+WF-00101,2026-11-06,Chassis,Evening,56,54,2,synthetic
+WF-00102,2026-11-06,Chassis,Night,49,44,5,synthetic
+WF-00103,2026-11-06,Electrical,Morning,49,49,0,synthetic
+WF-00104,2026-11-06,Electrical,Evening,46,43,3,synthetic
+WF-00105,2026-11-06,Electrical,Night,48,46,2,synthetic
+WF-00106,2026-11-06,Final Assembly,Morning,42,39,3,synthetic
+WF-00107,2026-11-06,Final Assembly,Evening,44,40,4,synthetic
+WF-00108,2026-11-06,Final Assembly,Night,49,46,3,synthetic
+WF-00109,2026-11-07,Body Shop,Morning,42,41,1,synthetic
+WF-00110,2026-11-07,Body Shop,Evening,44,43,1,synthetic
+WF-00111,2026-11-07,Body Shop,Night,46,45,1,synthetic
+WF-00112,2026-11-07,Paint Shop,Morning,50,48,2,synthetic
+WF-00113,2026-11-07,Paint Shop,Evening,47,46,1,synthetic
+WF-00114,2026-11-07,Paint Shop,Night,37,34,3,synthetic
+WF-00115,2026-11-07,Engine Assembly,Morning,40,39,1,synthetic
+WF-00116,2026-11-07,Engine Assembly,Evening,41,38,3,synthetic
+WF-00117,2026-11-07,Engine Assembly,Night,42,41,1,synthetic
+WF-00118,2026-11-07,Chassis,Morning,58,55,3,synthetic
+WF-00119,2026-11-07,Chassis,Evening,49,47,2,synthetic
+WF-00120,2026-11-07,Chassis,Night,53,49,4,synthetic
+WF-00121,2026-11-07,Electrical,Morning,47,44,3,synthetic
+WF-00122,2026-11-07,Electrical,Evening,59,56,3,synthetic
+WF-00123,2026-11-07,Electrical,Night,43,41,2,synthetic
+WF-00124,2026-11-07,Final Assembly,Morning,49,47,2,synthetic
+WF-00125,2026-11-07,Final Assembly,Evening,44,42,2,synthetic
+WF-00126,2026-11-07,Final Assembly,Night,47,40,7,synthetic
+WF-00127,2026-11-08,Body Shop,Morning,50,46,4,synthetic
+WF-00128,2026-11-08,Body Shop,Evening,42,41,1,synthetic
+WF-00129,2026-11-08,Body Shop,Night,46,40,6,synthetic
+WF-00130,2026-11-08,Paint Shop,Morning,38,34,4,synthetic
+WF-00131,2026-11-08,Paint Shop,Evening,42,39,3,synthetic
+WF-00132,2026-11-08,Paint Shop,Night,35,30,5,synthetic
+WF-00133,2026-11-08,Engine Assembly,Morning,54,49,5,synthetic
+WF-00134,2026-11-08,Engine Assembly,Evening,51,40,11,synthetic
+WF-00135,2026-11-08,Engine Assembly,Night,48,45,3,synthetic
+WF-00136,2026-11-08,Chassis,Morning,40,38,2,synthetic
+WF-00137,2026-11-08,Chassis,Evening,51,48,3,synthetic
+WF-00138,2026-11-08,Chassis,Night,49,47,2,synthetic
+WF-00139,2026-11-08,Electrical,Morning,56,55,1,synthetic
+WF-00140,2026-11-08,Electrical,Evening,59,56,3,synthetic
+WF-00141,2026-11-08,Electrical,Night,40,39,1,synthetic
+WF-00142,2026-11-08,Final Assembly,Morning,55,55,0,synthetic
+WF-00143,2026-11-08,Final Assembly,Evening,54,50,4,synthetic
+WF-00144,2026-11-08,Final Assembly,Night,48,46,2,synthetic
+WF-00145,2026-11-09,Body Shop,Morning,50,48,2,synthetic
+WF-00146,2026-11-09,Body Shop,Evening,45,42,3,synthetic
+WF-00147,2026-11-09,Body Shop,Night,40,36,4,synthetic
+WF-00148,2026-11-09,Paint Shop,Morning,43,38,5,synthetic
+WF-00149,2026-11-09,Paint Shop,Evening,44,40,4,synthetic
+WF-00150,2026-11-09,Paint Shop,Night,36,31,5,synthetic
+WF-00151,2026-11-09,Engine Assembly,Morning,42,41,1,synthetic
+WF-00152,2026-11-09,Engine Assembly,Evening,57,53,4,synthetic
+WF-00153,2026-11-09,Engine Assembly,Night,50,48,2,synthetic
+WF-00154,2026-11-09,Chassis,Morning,42,40,2,synthetic
+WF-00155,2026-11-09,Chassis,Evening,39,38,1,synthetic
+WF-00156,2026-11-09,Chassis,Night,41,39,2,synthetic
+WF-00157,2026-11-09,Electrical,Morning,49,43,6,synthetic
+WF-00158,2026-11-09,Electrical,Evening,59,58,1,synthetic
+WF-00159,2026-11-09,Electrical,Night,36,23,13,synthetic
+WF-00160,2026-11-09,Final Assembly,Morning,40,37,3,synthetic
+WF-00161,2026-11-09,Final Assembly,Evening,58,54,4,synthetic
+WF-00162,2026-11-09,Final Assembly,Night,52,50,2,synthetic
+WF-00163,2026-11-10,Body Shop,Morning,38,37,1,synthetic
+WF-00164,2026-11-10,Body Shop,Evening,58,54,4,synthetic
+WF-00165,2026-11-10,Body Shop,Night,48,44,4,synthetic
+WF-00166,2026-11-10,Paint Shop,Morning,52,50,2,synthetic
+WF-00167,2026-11-10,Paint Shop,Evening,44,41,3,synthetic
+WF-00168,2026-11-10,Paint Shop,Night,43,41,2,synthetic
+WF-00169,2026-11-10,Engine Assembly,Morning,44,42,2,synthetic
+WF-00170,2026-11-10,Engine Assembly,Evening,53,50,3,synthetic
+WF-00171,2026-11-10,Engine Assembly,Night,42,42,0,synthetic
+WF-00172,2026-11-10,Chassis,Morning,59,54,5,synthetic
+WF-00173,2026-11-10,Chassis,Evening,45,43,2,synthetic
+WF-00174,2026-11-10,Chassis,Night,32,31,1,synthetic
+WF-00175,2026-11-10,Electrical,Morning,39,39,0,synthetic
+WF-00176,2026-11-10,Electrical,Evening,39,35,4,synthetic
+WF-00177,2026-11-10,Electrical,Night,33,31,2,synthetic
+WF-00178,2026-11-10,Final Assembly,Morning,53,52,1,synthetic
+WF-00179,2026-11-10,Final Assembly,Evening,55,50,5,synthetic
+WF-00180,2026-11-10,Final Assembly,Night,45,43,2,synthetic
+WF-00181,2026-11-11,Body Shop,Morning,38,35,3,synthetic
+WF-00182,2026-11-11,Body Shop,Evening,49,49,0,synthetic
+WF-00183,2026-11-11,Body Shop,Night,53,50,3,synthetic
+WF-00184,2026-11-11,Paint Shop,Morning,39,38,1,synthetic
+WF-00185,2026-11-11,Paint Shop,Evening,43,38,5,synthetic
+WF-00186,2026-11-11,Paint Shop,Night,44,37,7,synthetic
+WF-00187,2026-11-11,Engine Assembly,Morning,43,42,1,synthetic
+WF-00188,2026-11-11,Engine Assembly,Evening,39,35,4,synthetic
+WF-00189,2026-11-11,Engine Assembly,Night,50,49,1,synthetic
+WF-00190,2026-11-11,Chassis,Morning,54,52,2,synthetic
+WF-00191,2026-11-11,Chassis,Evening,49,41,8,synthetic
+WF-00192,2026-11-11,Chassis,Night,49,48,1,synthetic
+WF-00193,2026-11-11,Electrical,Morning,46,45,1,synthetic
+WF-00194,2026-11-11,Electrical,Evening,40,37,3,synthetic
+WF-00195,2026-11-11,Electrical,Night,46,43,3,synthetic
+WF-00196,2026-11-11,Final Assembly,Morning,57,53,4,synthetic
+WF-00197,2026-11-11,Final Assembly,Evening,40,38,2,synthetic
+WF-00198,2026-11-11,Final Assembly,Night,53,53,0,synthetic
+WF-00199,2026-11-12,Body Shop,Morning,44,43,1,synthetic
+WF-00200,2026-11-12,Body Shop,Evening,55,54,1,synthetic
+WF-00201,2026-11-12,Body Shop,Night,32,31,1,synthetic
+WF-00202,2026-11-12,Paint Shop,Morning,39,37,2,synthetic
+WF-00203,2026-11-12,Paint Shop,Evening,48,44,4,synthetic
+WF-00204,2026-11-12,Paint Shop,Night,36,31,5,synthetic
+WF-00205,2026-11-12,Engine Assembly,Morning,41,40,1,synthetic
+WF-00206,2026-11-12,Engine Assembly,Evening,45,45,0,synthetic
+WF-00207,2026-11-12,Engine Assembly,Night,32,31,1,synthetic
+WF-00208,2026-11-12,Chassis,Morning,44,41,3,synthetic
+WF-00209,2026-11-12,Chassis,Evening,40,37,3,synthetic
+WF-00210,2026-11-12,Chassis,Night,41,34,7,synthetic
+WF-00211,2026-11-12,Electrical,Morning,47,45,2,synthetic
+WF-00212,2026-11-12,Electrical,Evening,43,43,0,synthetic
+WF-00213,2026-11-12,Electrical,Night,36,29,7,synthetic
+WF-00214,2026-11-12,Final Assembly,Morning,38,37,1,synthetic
+WF-00215,2026-11-12,Final Assembly,Evening,40,39,1,synthetic
+WF-00216,2026-11-12,Final Assembly,Night,33,28,5,synthetic
+WF-00217,2026-11-13,Body Shop,Morning,40,37,3,synthetic
+WF-00218,2026-11-13,Body Shop,Evening,56,56,0,synthetic
+WF-00219,2026-11-13,Body Shop,Night,33,31,2,synthetic
+WF-00220,2026-11-13,Paint Shop,Morning,43,40,3,synthetic
+WF-00221,2026-11-13,Paint Shop,Evening,54,53,1,synthetic
+WF-00222,2026-11-13,Paint Shop,Night,50,45,5,synthetic
+WF-00223,2026-11-13,Engine Assembly,Morning,57,56,1,synthetic
+WF-00224,2026-11-13,Engine Assembly,Evening,38,36,2,synthetic
+WF-00225,2026-11-13,Engine Assembly,Night,44,41,3,synthetic
+WF-00226,2026-11-13,Chassis,Morning,50,47,3,synthetic
+WF-00227,2026-11-13,Chassis,Evening,53,51,2,synthetic
+WF-00228,2026-11-13,Chassis,Night,39,37,2,synthetic
+WF-00229,2026-11-13,Electrical,Morning,57,55,2,synthetic
+WF-00230,2026-11-13,Electrical,Evening,56,56,0,synthetic
+WF-00231,2026-11-13,Electrical,Night,46,41,5,synthetic
+WF-00232,2026-11-13,Final Assembly,Morning,58,56,2,synthetic
+WF-00233,2026-11-13,Final Assembly,Evening,58,56,2,synthetic
+WF-00234,2026-11-13,Final Assembly,Night,52,50,2,synthetic
+WF-00235,2026-11-14,Body Shop,Morning,43,42,1,synthetic
+WF-00236,2026-11-14,Body Shop,Evening,54,53,1,synthetic
+WF-00237,2026-11-14,Body Shop,Night,42,42,0,synthetic
+WF-00238,2026-11-14,Paint Shop,Morning,52,46,6,synthetic
+WF-00239,2026-11-14,Paint Shop,Evening,57,56,1,synthetic
+WF-00240,2026-11-14,Paint Shop,Night,43,42,1,synthetic
+WF-00241,2026-11-14,Engine Assembly,Morning,49,48,1,synthetic
+WF-00242,2026-11-14,Engine Assembly,Evening,39,31,8,synthetic
+WF-00243,2026-11-14,Engine Assembly,Night,39,38,1,synthetic
+WF-00244,2026-11-14,Chassis,Morning,49,44,5,synthetic
+WF-00245,2026-11-14,Chassis,Evening,54,52,2,synthetic
+WF-00246,2026-11-14,Chassis,Night,33,33,0,synthetic
+WF-00247,2026-11-14,Electrical,Morning,51,50,1,synthetic
+WF-00248,2026-11-14,Electrical,Evening,51,51,0,synthetic
+WF-00249,2026-11-14,Electrical,Night,51,43,8,synthetic
+WF-00250,2026-11-14,Final Assembly,Morning,46,46,0,synthetic
+WF-00251,2026-11-14,Final Assembly,Evening,41,34,7,synthetic
+WF-00252,2026-11-14,Final Assembly,Night,53,44,9,synthetic
+WF-00253,2026-11-15,Body Shop,Morning,48,42,6,synthetic
+WF-00254,2026-11-15,Body Shop,Evening,47,40,7,synthetic
+WF-00255,2026-11-15,Body Shop,Night,45,44,1,synthetic
+WF-00256,2026-11-15,Paint Shop,Morning,48,46,2,synthetic
+WF-00257,2026-11-15,Paint Shop,Evening,50,46,4,synthetic
+WF-00258,2026-11-15,Paint Shop,Night,49,48,1,synthetic
+WF-00259,2026-11-15,Engine Assembly,Morning,51,46,5,synthetic
+WF-00260,2026-11-15,Engine Assembly,Evening,52,45,7,synthetic
+WF-00261,2026-11-15,Engine Assembly,Night,33,30,3,synthetic
+WF-00262,2026-11-15,Chassis,Morning,49,46,3,synthetic
+WF-00263,2026-11-15,Chassis,Evening,58,56,2,synthetic
+WF-00264,2026-11-15,Chassis,Night,35,33,2,synthetic
+WF-00265,2026-11-15,Electrical,Morning,51,48,3,synthetic
+WF-00266,2026-11-15,Electrical,Evening,53,49,4,synthetic
+WF-00267,2026-11-15,Electrical,Night,35,32,3,synthetic
+WF-00268,2026-11-15,Final Assembly,Morning,45,33,12,synthetic
+WF-00269,2026-11-15,Final Assembly,Evening,39,35,4,synthetic
+WF-00270,2026-11-15,Final Assembly,Night,51,48,3,synthetic
+WF-00271,2026-11-16,Body Shop,Morning,43,41,2,synthetic
+WF-00272,2026-11-16,Body Shop,Evening,44,41,3,synthetic
+WF-00273,2026-11-16,Body Shop,Night,32,27,5,synthetic
+WF-00274,2026-11-16,Paint Shop,Morning,54,50,4,synthetic
+WF-00275,2026-11-16,Paint Shop,Evening,43,37,6,synthetic
+WF-00276,2026-11-16,Paint Shop,Night,49,48,1,synthetic
+WF-00277,2026-11-16,Engine Assembly,Morning,38,36,2,synthetic
+WF-00278,2026-11-16,Engine Assembly,Evening,49,48,1,synthetic
+WF-00279,2026-11-16,Engine Assembly,Night,45,43,2,synthetic
+WF-00280,2026-11-16,Chassis,Morning,42,37,5,synthetic
+WF-00281,2026-11-16,Chassis,Evening,56,53,3,synthetic
+WF-00282,2026-11-16,Chassis,Night,39,33,6,synthetic
+WF-00283,2026-11-16,Electrical,Morning,42,38,4,synthetic
+WF-00284,2026-11-16,Electrical,Evening,40,37,3,synthetic
+WF-00285,2026-11-16,Electrical,Night,46,46,0,synthetic
+WF-00286,2026-11-16,Final Assembly,Morning,44,42,2,synthetic
+WF-00287,2026-11-16,Final Assembly,Evening,52,50,2,synthetic
+WF-00288,2026-11-16,Final Assembly,Night,48,46,2,synthetic
+WF-00289,2026-11-17,Body Shop,Morning,58,57,1,synthetic
+WF-00290,2026-11-17,Body Shop,Evening,44,40,4,synthetic
+WF-00291,2026-11-17,Body Shop,Night,36,32,4,synthetic
+WF-00292,2026-11-17,Paint Shop,Morning,42,41,1,synthetic
+WF-00293,2026-11-17,Paint Shop,Evening,59,56,3,synthetic
+WF-00294,2026-11-17,Paint Shop,Night,40,37,3,synthetic
+WF-00295,2026-11-17,Engine Assembly,Morning,58,57,1,synthetic
+WF-00296,2026-11-17,Engine Assembly,Evening,50,48,2,synthetic
+WF-00297,2026-11-17,Engine Assembly,Night,48,47,1,synthetic
+WF-00298,2026-11-17,Chassis,Morning,48,45,3,synthetic
+WF-00299,2026-11-17,Chassis,Evening,53,52,1,synthetic
+WF-00300,2026-11-17,Chassis,Night,32,29,3,synthetic
+WF-00301,2026-11-17,Electrical,Morning,51,51,0,synthetic
+WF-00302,2026-11-17,Electrical,Evening,39,33,6,synthetic
+WF-00303,2026-11-17,Electrical,Night,46,38,8,synthetic
+WF-00304,2026-11-17,Final Assembly,Morning,45,39,6,synthetic
+WF-00305,2026-11-17,Final Assembly,Evening,41,35,6,synthetic
+WF-00306,2026-11-17,Final Assembly,Night,41,38,3,synthetic
+WF-00307,2026-11-18,Body Shop,Morning,54,51,3,synthetic
+WF-00308,2026-11-18,Body Shop,Evening,59,54,5,synthetic
+WF-00309,2026-11-18,Body Shop,Night,36,34,2,synthetic
+WF-00310,2026-11-18,Paint Shop,Morning,43,42,1,synthetic
+WF-00311,2026-11-18,Paint Shop,Evening,54,51,3,synthetic
+WF-00312,2026-11-18,Paint Shop,Night,41,39,2,synthetic
+WF-00313,2026-11-18,Engine Assembly,Morning,41,40,1,synthetic
+WF-00314,2026-11-18,Engine Assembly,Evening,59,58,1,synthetic
+WF-00315,2026-11-18,Engine Assembly,Night,41,38,3,synthetic
+WF-00316,2026-11-18,Chassis,Morning,55,48,7,synthetic
+WF-00317,2026-11-18,Chassis,Evening,55,54,1,synthetic
+WF-00318,2026-11-18,Chassis,Night,48,42,6,synthetic
+WF-00319,2026-11-18,Electrical,Morning,58,56,2,synthetic
+WF-00320,2026-11-18,Electrical,Evening,45,45,0,synthetic
+WF-00321,2026-11-18,Electrical,Night,50,46,4,synthetic
+WF-00322,2026-11-18,Final Assembly,Morning,41,40,1,synthetic
+WF-00323,2026-11-18,Final Assembly,Evening,44,43,1,synthetic
+WF-00324,2026-11-18,Final Assembly,Night,36,36,0,synthetic
+WF-00325,2026-11-19,Body Shop,Morning,39,34,5,synthetic
+WF-00326,2026-11-19,Body Shop,Evening,41,40,1,synthetic
+WF-00327,2026-11-19,Body Shop,Night,47,45,2,synthetic
+WF-00328,2026-11-19,Paint Shop,Morning,47,42,5,synthetic
+WF-00329,2026-11-19,Paint Shop,Evening,50,48,2,synthetic
+WF-00330,2026-11-19,Paint Shop,Night,47,43,4,synthetic
+WF-00331,2026-11-19,Engine Assembly,Morning,50,47,3,synthetic
+WF-00332,2026-11-19,Engine Assembly,Evening,48,44,4,synthetic
+WF-00333,2026-11-19,Engine Assembly,Night,33,29,4,synthetic
+WF-00334,2026-11-19,Chassis,Morning,51,49,2,synthetic
+WF-00335,2026-11-19,Chassis,Evening,58,56,2,synthetic
+WF-00336,2026-11-19,Chassis,Night,40,37,3,synthetic
+WF-00337,2026-11-19,Electrical,Morning,38,38,0,synthetic
+WF-00338,2026-11-19,Electrical,Evening,48,45,3,synthetic
+WF-00339,2026-11-19,Electrical,Night,38,36,2,synthetic
+WF-00340,2026-11-19,Final Assembly,Morning,50,49,1,synthetic
+WF-00341,2026-11-19,Final Assembly,Evening,41,39,2,synthetic
+WF-00342,2026-11-19,Final Assembly,Night,34,34,0,synthetic
+WF-00343,2026-11-20,Body Shop,Morning,41,41,0,synthetic
+WF-00344,2026-11-20,Body Shop,Evening,58,52,6,synthetic
+WF-00345,2026-11-20,Body Shop,Night,44,35,9,synthetic
+WF-00346,2026-11-20,Paint Shop,Morning,59,58,1,synthetic
+WF-00347,2026-11-20,Paint Shop,Evening,50,48,2,synthetic
+WF-00348,2026-11-20,Paint Shop,Night,36,31,5,synthetic
+WF-00349,2026-11-20,Engine Assembly,Morning,53,50,3,synthetic
+WF-00350,2026-11-20,Engine Assembly,Evening,56,54,2,synthetic
+WF-00351,2026-11-20,Engine Assembly,Night,52,50,2,synthetic
+WF-00352,2026-11-20,Chassis,Morning,49,46,3,synthetic
+WF-00353,2026-11-20,Chassis,Evening,44,42,2,synthetic
+WF-00354,2026-11-20,Chassis,Night,44,38,6,synthetic
+WF-00355,2026-11-20,Electrical,Morning,47,43,4,synthetic
+WF-00356,2026-11-20,Electrical,Evening,45,43,2,synthetic
+WF-00357,2026-11-20,Electrical,Night,36,35,1,synthetic
+WF-00358,2026-11-20,Final Assembly,Morning,57,52,5,synthetic
+WF-00359,2026-11-20,Final Assembly,Evening,40,34,6,synthetic
+WF-00360,2026-11-20,Final Assembly,Night,33,31,2,synthetic
+WF-00361,2026-11-21,Body Shop,Morning,45,44,1,synthetic
+WF-00362,2026-11-21,Body Shop,Evening,39,38,1,synthetic
+WF-00363,2026-11-21,Body Shop,Night,45,44,1,synthetic
+WF-00364,2026-11-21,Paint Shop,Morning,58,55,3,synthetic
+WF-00365,2026-11-21,Paint Shop,Evening,52,50,2,synthetic
+WF-00366,2026-11-21,Paint Shop,Night,35,33,2,synthetic
+WF-00367,2026-11-21,Engine Assembly,Morning,38,38,0,synthetic
+WF-00368,2026-11-21,Engine Assembly,Evening,46,41,5,synthetic
+WF-00369,2026-11-21,Engine Assembly,Night,47,46,1,synthetic
+WF-00370,2026-11-21,Chassis,Morning,39,39,0,synthetic
+WF-00371,2026-11-21,Chassis,Evening,52,46,6,synthetic
+WF-00372,2026-11-21,Chassis,Night,34,32,2,synthetic
+WF-00373,2026-11-21,Electrical,Morning,55,53,2,synthetic
+WF-00374,2026-11-21,Electrical,Evening,41,39,2,synthetic
+WF-00375,2026-11-21,Electrical,Night,41,39,2,synthetic
+WF-00376,2026-11-21,Final Assembly,Morning,50,46,4,synthetic
+WF-00377,2026-11-21,Final Assembly,Evening,47,41,6,synthetic
+WF-00378,2026-11-21,Final Assembly,Night,51,48,3,synthetic
+WF-00379,2026-11-22,Body Shop,Morning,39,35,4,synthetic
+WF-00380,2026-11-22,Body Shop,Evening,46,43,3,synthetic
+WF-00381,2026-11-22,Body Shop,Night,43,42,1,synthetic
+WF-00382,2026-11-22,Paint Shop,Morning,43,38,5,synthetic
+WF-00383,2026-11-22,Paint Shop,Evening,52,48,4,synthetic
+WF-00384,2026-11-22,Paint Shop,Night,50,43,7,synthetic
+WF-00385,2026-11-22,Engine Assembly,Morning,55,54,1,synthetic
+WF-00386,2026-11-22,Engine Assembly,Evening,58,56,2,synthetic
+WF-00387,2026-11-22,Engine Assembly,Night,34,31,3,synthetic
+WF-00388,2026-11-22,Chassis,Morning,38,36,2,synthetic
+WF-00389,2026-11-22,Chassis,Evening,44,40,4,synthetic
+WF-00390,2026-11-22,Chassis,Night,48,48,0,synthetic
+WF-00391,2026-11-22,Electrical,Morning,52,51,1,synthetic
+WF-00392,2026-11-22,Electrical,Evening,41,39,2,synthetic
+WF-00393,2026-11-22,Electrical,Night,36,32,4,synthetic
+WF-00394,2026-11-22,Final Assembly,Morning,45,41,4,synthetic
+WF-00395,2026-11-22,Final Assembly,Evening,59,54,5,synthetic
+WF-00396,2026-11-22,Final Assembly,Night,47,44,3,synthetic
+WF-00397,2026-11-23,Body Shop,Morning,45,40,5,synthetic
+WF-00398,2026-11-23,Body Shop,Evening,57,55,2,synthetic
+WF-00399,2026-11-23,Body Shop,Night,49,44,5,synthetic
+WF-00400,2026-11-23,Paint Shop,Morning,48,47,1,synthetic
+WF-00401,2026-11-23,Paint Shop,Evening,40,35,5,synthetic
+WF-00402,2026-11-23,Paint Shop,Night,43,40,3,synthetic
+WF-00403,2026-11-23,Engine Assembly,Morning,40,33,7,synthetic
+WF-00404,2026-11-23,Engine Assembly,Evening,53,52,1,synthetic
+WF-00405,2026-11-23,Engine Assembly,Night,46,44,2,synthetic
+WF-00406,2026-11-23,Chassis,Morning,47,44,3,synthetic
+WF-00407,2026-11-23,Chassis,Evening,53,49,4,synthetic
+WF-00408,2026-11-23,Chassis,Night,32,28,4,synthetic
+WF-00409,2026-11-23,Electrical,Morning,50,47,3,synthetic
+WF-00410,2026-11-23,Electrical,Evening,59,55,4,synthetic
+WF-00411,2026-11-23,Electrical,Night,52,52,0,synthetic
+WF-00412,2026-11-23,Final Assembly,Morning,40,39,1,synthetic
+WF-00413,2026-11-23,Final Assembly,Evening,47,41,6,synthetic
+WF-00414,2026-11-23,Final Assembly,Night,47,43,4,synthetic
+WF-00415,2026-11-24,Body Shop,Morning,38,34,4,synthetic
+WF-00416,2026-11-24,Body Shop,Evening,54,51,3,synthetic
+WF-00417,2026-11-24,Body Shop,Night,44,42,2,synthetic
+WF-00418,2026-11-24,Paint Shop,Morning,50,47,3,synthetic
+WF-00419,2026-11-24,Paint Shop,Evening,54,53,1,synthetic
+WF-00420,2026-11-24,Paint Shop,Night,39,36,3,synthetic
+WF-00421,2026-11-24,Engine Assembly,Morning,47,46,1,synthetic
+WF-00422,2026-11-24,Engine Assembly,Evening,43,41,2,synthetic
+WF-00423,2026-11-24,Engine Assembly,Night,44,33,11,synthetic
+WF-00424,2026-11-24,Chassis,Morning,41,39,2,synthetic
+WF-00425,2026-11-24,Chassis,Evening,44,40,4,synthetic
+WF-00426,2026-11-24,Chassis,Night,35,21,14,synthetic
+WF-00427,2026-11-24,Electrical,Morning,40,38,2,synthetic
+WF-00428,2026-11-24,Electrical,Evening,55,52,3,synthetic
+WF-00429,2026-11-24,Electrical,Night,53,51,2,synthetic
+WF-00430,2026-11-24,Final Assembly,Morning,38,35,3,synthetic
+WF-00431,2026-11-24,Final Assembly,Evening,50,49,1,synthetic
+WF-00432,2026-11-24,Final Assembly,Night,53,53,0,synthetic
+WF-00433,2026-11-25,Body Shop,Morning,42,38,4,synthetic
+WF-00434,2026-11-25,Body Shop,Evening,39,34,5,synthetic
+WF-00435,2026-11-25,Body Shop,Night,47,39,8,synthetic
+WF-00436,2026-11-25,Paint Shop,Morning,38,38,0,synthetic
+WF-00437,2026-11-25,Paint Shop,Evening,47,41,6,synthetic
+WF-00438,2026-11-25,Paint Shop,Night,45,45,0,synthetic
+WF-00439,2026-11-25,Engine Assembly,Morning,55,54,1,synthetic
+WF-00440,2026-11-25,Engine Assembly,Evening,42,39,3,synthetic
+WF-00441,2026-11-25,Engine Assembly,Night,46,46,0,synthetic
+WF-00442,2026-11-25,Chassis,Morning,58,56,2,synthetic
+WF-00443,2026-11-25,Chassis,Evening,43,43,0,synthetic
+WF-00444,2026-11-25,Chassis,Night,32,30,2,synthetic
+WF-00445,2026-11-25,Electrical,Morning,38,34,4,synthetic
+WF-00446,2026-11-25,Electrical,Evening,40,37,3,synthetic
+WF-00447,2026-11-25,Electrical,Night,53,45,8,synthetic
+WF-00448,2026-11-25,Final Assembly,Morning,39,35,4,synthetic
+WF-00449,2026-11-25,Final Assembly,Evening,46,44,2,synthetic
+WF-00450,2026-11-25,Final Assembly,Night,42,41,1,synthetic
+WF-00451,2026-11-26,Body Shop,Morning,46,44,2,synthetic
+WF-00452,2026-11-26,Body Shop,Evening,49,46,3,synthetic
+WF-00453,2026-11-26,Body Shop,Night,53,52,1,synthetic
+WF-00454,2026-11-26,Paint Shop,Morning,49,42,7,synthetic
+WF-00455,2026-11-26,Paint Shop,Evening,40,37,3,synthetic
+WF-00456,2026-11-26,Paint Shop,Night,48,46,2,synthetic
+WF-00457,2026-11-26,Engine Assembly,Morning,56,54,2,synthetic
+WF-00458,2026-11-26,Engine Assembly,Evening,55,53,2,synthetic
+WF-00459,2026-11-26,Engine Assembly,Night,44,42,2,synthetic
+WF-00460,2026-11-26,Chassis,Morning,58,57,1,synthetic
+WF-00461,2026-11-26,Chassis,Evening,53,52,1,synthetic
+WF-00462,2026-11-26,Chassis,Night,48,46,2,synthetic
+WF-00463,2026-11-26,Electrical,Morning,44,42,2,synthetic
+WF-00464,2026-11-26,Electrical,Evening,38,35,3,synthetic
+WF-00465,2026-11-26,Electrical,Night,43,42,1,synthetic
+WF-00466,2026-11-26,Final Assembly,Morning,42,42,0,synthetic
+WF-00467,2026-11-26,Final Assembly,Evening,59,54,5,synthetic
+WF-00468,2026-11-26,Final Assembly,Night,38,37,1,synthetic
+WF-00469,2026-11-27,Body Shop,Morning,45,45,0,synthetic
+WF-00470,2026-11-27,Body Shop,Evening,44,41,3,synthetic
+WF-00471,2026-11-27,Body Shop,Night,51,48,3,synthetic
+WF-00472,2026-11-27,Paint Shop,Morning,48,43,5,synthetic
+WF-00473,2026-11-27,Paint Shop,Evening,52,51,1,synthetic
+WF-00474,2026-11-27,Paint Shop,Night,35,32,3,synthetic
+WF-00475,2026-11-27,Engine Assembly,Morning,42,41,1,synthetic
+WF-00476,2026-11-27,Engine Assembly,Evening,59,52,7,synthetic
+WF-00477,2026-11-27,Engine Assembly,Night,52,49,3,synthetic
+WF-00478,2026-11-27,Chassis,Morning,48,44,4,synthetic
+WF-00479,2026-11-27,Chassis,Evening,46,44,2,synthetic
+WF-00480,2026-11-27,Chassis,Night,51,49,2,synthetic
+WF-00481,2026-11-27,Electrical,Morning,57,55,2,synthetic
+WF-00482,2026-11-27,Electrical,Evening,56,53,3,synthetic
+WF-00483,2026-11-27,Electrical,Night,33,33,0,synthetic
+WF-00484,2026-11-27,Final Assembly,Morning,54,51,3,synthetic
+WF-00485,2026-11-27,Final Assembly,Evening,48,47,1,synthetic
+WF-00486,2026-11-27,Final Assembly,Night,40,37,3,synthetic
+WF-00487,2026-11-28,Body Shop,Morning,56,55,1,synthetic
+WF-00488,2026-11-28,Body Shop,Evening,57,55,2,synthetic
+WF-00489,2026-11-28,Body Shop,Night,45,44,1,synthetic
+WF-00490,2026-11-28,Paint Shop,Morning,54,49,5,synthetic
+WF-00491,2026-11-28,Paint Shop,Evening,59,56,3,synthetic
+WF-00492,2026-11-28,Paint Shop,Night,46,40,6,synthetic
+WF-00493,2026-11-28,Engine Assembly,Morning,40,40,0,synthetic
+WF-00494,2026-11-28,Engine Assembly,Evening,46,46,0,synthetic
+WF-00495,2026-11-28,Engine Assembly,Night,41,39,2,synthetic
+WF-00496,2026-11-28,Chassis,Morning,59,56,3,synthetic
+WF-00497,2026-11-28,Chassis,Evening,42,41,1,synthetic
+WF-00498,2026-11-28,Chassis,Night,33,29,4,synthetic
+WF-00499,2026-11-28,Electrical,Morning,46,43,3,synthetic
+WF-00500,2026-11-28,Electrical,Evening,38,35,3,synthetic
+WF-00501,2026-11-28,Electrical,Night,36,32,4,synthetic
+WF-00502,2026-11-28,Final Assembly,Morning,38,36,2,synthetic
+WF-00503,2026-11-28,Final Assembly,Evening,44,44,0,synthetic
+WF-00504,2026-11-28,Final Assembly,Night,50,49,1,synthetic
+WF-00505,2026-11-29,Body Shop,Morning,52,39,13,synthetic
+WF-00506,2026-11-29,Body Shop,Evening,52,50,2,synthetic
+WF-00507,2026-11-29,Body Shop,Night,52,43,9,synthetic
+WF-00508,2026-11-29,Paint Shop,Morning,45,41,4,synthetic
+WF-00509,2026-11-29,Paint Shop,Evening,55,54,1,synthetic
+WF-00510,2026-11-29,Paint Shop,Night,39,36,3,synthetic
+WF-00511,2026-11-29,Engine Assembly,Morning,52,50,2,synthetic
+WF-00512,2026-11-29,Engine Assembly,Evening,58,55,3,synthetic
+WF-00513,2026-11-29,Engine Assembly,Night,35,33,2,synthetic
+WF-00514,2026-11-29,Chassis,Morning,43,41,2,synthetic
+WF-00515,2026-11-29,Chassis,Evening,56,52,4,synthetic
+WF-00516,2026-11-29,Chassis,Night,39,38,1,synthetic
+WF-00517,2026-11-29,Electrical,Morning,45,42,3,synthetic
+WF-00518,2026-11-29,Electrical,Evening,44,41,3,synthetic
+WF-00519,2026-11-29,Electrical,Night,46,43,3,synthetic
+WF-00520,2026-11-29,Final Assembly,Morning,40,38,2,synthetic
+WF-00521,2026-11-29,Final Assembly,Evening,56,55,1,synthetic
+WF-00522,2026-11-29,Final Assembly,Night,52,49,3,synthetic
+WF-00523,2026-11-30,Body Shop,Morning,46,45,1,synthetic
+WF-00524,2026-11-30,Body Shop,Evening,57,56,1,synthetic
+WF-00525,2026-11-30,Body Shop,Night,50,38,12,synthetic
+WF-00526,2026-11-30,Paint Shop,Morning,44,42,2,synthetic
+WF-00527,2026-11-30,Paint Shop,Evening,55,54,1,synthetic
+WF-00528,2026-11-30,Paint Shop,Night,51,47,4,synthetic
+WF-00529,2026-11-30,Engine Assembly,Morning,44,41,3,synthetic
+WF-00530,2026-11-30,Engine Assembly,Evening,47,43,4,synthetic
+WF-00531,2026-11-30,Engine Assembly,Night,35,31,4,synthetic
+WF-00532,2026-11-30,Chassis,Morning,48,47,1,synthetic
+WF-00533,2026-11-30,Chassis,Evening,56,55,1,synthetic
+WF-00534,2026-11-30,Chassis,Night,38,37,1,synthetic
+WF-00535,2026-11-30,Electrical,Morning,48,45,3,synthetic
+WF-00536,2026-11-30,Electrical,Evening,55,54,1,synthetic
+WF-00537,2026-11-30,Electrical,Night,41,40,1,synthetic
+WF-00538,2026-11-30,Final Assembly,Morning,50,48,2,synthetic
+WF-00539,2026-11-30,Final Assembly,Evening,59,59,0,synthetic
+WF-00540,2026-11-30,Final Assembly,Night,45,43,2,synthetic
+WF-00541,2026-12-01,Body Shop,Morning,39,36,3,synthetic
+WF-00542,2026-12-01,Body Shop,Evening,51,47,4,synthetic
+WF-00543,2026-12-01,Body Shop,Night,39,37,2,synthetic
+WF-00544,2026-12-01,Paint Shop,Morning,40,38,2,synthetic
+WF-00545,2026-12-01,Paint Shop,Evening,42,39,3,synthetic
+WF-00546,2026-12-01,Paint Shop,Night,32,30,2,synthetic
+WF-00547,2026-12-01,Engine Assembly,Morning,42,38,4,synthetic
+WF-00548,2026-12-01,Engine Assembly,Evening,48,43,5,synthetic
+WF-00549,2026-12-01,Engine Assembly,Night,46,44,2,synthetic
+WF-00550,2026-12-01,Chassis,Morning,43,40,3,synthetic
+WF-00551,2026-12-01,Chassis,Evening,38,38,0,synthetic
+WF-00552,2026-12-01,Chassis,Night,41,41,0,synthetic
+WF-00553,2026-12-01,Electrical,Morning,48,48,0,synthetic
+WF-00554,2026-12-01,Electrical,Evening,47,45,2,synthetic
+WF-00555,2026-12-01,Electrical,Night,46,40,6,synthetic
+WF-00556,2026-12-01,Final Assembly,Morning,59,57,2,synthetic
+WF-00557,2026-12-01,Final Assembly,Evening,54,52,2,synthetic
+WF-00558,2026-12-01,Final Assembly,Night,38,36,2,synthetic
+WF-00559,2026-12-02,Body Shop,Morning,50,48,2,synthetic
+WF-00560,2026-12-02,Body Shop,Evening,54,50,4,synthetic
+WF-00561,2026-12-02,Body Shop,Night,42,36,6,synthetic
+WF-00562,2026-12-02,Paint Shop,Morning,47,45,2,synthetic
+WF-00563,2026-12-02,Paint Shop,Evening,57,53,4,synthetic
+WF-00564,2026-12-02,Paint Shop,Night,44,43,1,synthetic
+WF-00565,2026-12-02,Engine Assembly,Morning,59,54,5,synthetic
+WF-00566,2026-12-02,Engine Assembly,Evening,47,44,3,synthetic
+WF-00567,2026-12-02,Engine Assembly,Night,50,48,2,synthetic
+WF-00568,2026-12-02,Chassis,Morning,40,38,2,synthetic
+WF-00569,2026-12-02,Chassis,Evening,38,36,2,synthetic
+WF-00570,2026-12-02,Chassis,Night,38,34,4,synthetic
+WF-00571,2026-12-02,Electrical,Morning,56,53,3,synthetic
+WF-00572,2026-12-02,Electrical,Evening,39,36,3,synthetic
+WF-00573,2026-12-02,Electrical,Night,52,51,1,synthetic
+WF-00574,2026-12-02,Final Assembly,Morning,55,54,1,synthetic
+WF-00575,2026-12-02,Final Assembly,Evening,42,40,2,synthetic
+WF-00576,2026-12-02,Final Assembly,Night,41,37,4,synthetic
+WF-00577,2026-12-03,Body Shop,Morning,50,48,2,synthetic
+WF-00578,2026-12-03,Body Shop,Evening,52,47,5,synthetic
+WF-00579,2026-12-03,Body Shop,Night,34,31,3,synthetic
+WF-00580,2026-12-03,Paint Shop,Morning,53,50,3,synthetic
+WF-00581,2026-12-03,Paint Shop,Evening,39,35,4,synthetic
+WF-00582,2026-12-03,Paint Shop,Night,36,33,3,synthetic
+WF-00583,2026-12-03,Engine Assembly,Morning,45,43,2,synthetic
+WF-00584,2026-12-03,Engine Assembly,Evening,57,48,9,synthetic
+WF-00585,2026-12-03,Engine Assembly,Night,53,52,1,synthetic
+WF-00586,2026-12-03,Chassis,Morning,46,38,8,synthetic
+WF-00587,2026-12-03,Chassis,Evening,52,50,2,synthetic
+WF-00588,2026-12-03,Chassis,Night,49,44,5,synthetic
+WF-00589,2026-12-03,Electrical,Morning,43,36,7,synthetic
+WF-00590,2026-12-03,Electrical,Evening,51,48,3,synthetic
+WF-00591,2026-12-03,Electrical,Night,52,47,5,synthetic
+WF-00592,2026-12-03,Final Assembly,Morning,43,41,2,synthetic
+WF-00593,2026-12-03,Final Assembly,Evening,45,43,2,synthetic
+WF-00594,2026-12-03,Final Assembly,Night,32,30,2,synthetic
+WF-00595,2026-12-04,Body Shop,Morning,41,37,4,synthetic
+WF-00596,2026-12-04,Body Shop,Evening,44,37,7,synthetic
+WF-00597,2026-12-04,Body Shop,Night,45,43,2,synthetic
+WF-00598,2026-12-04,Paint Shop,Morning,51,51,0,synthetic
+WF-00599,2026-12-04,Paint Shop,Evening,45,42,3,synthetic
+WF-00600,2026-12-04,Paint Shop,Night,50,49,1,synthetic
+WF-00601,2026-12-04,Engine Assembly,Morning,59,56,3,synthetic
+WF-00602,2026-12-04,Engine Assembly,Evening,45,44,1,synthetic
+WF-00603,2026-12-04,Engine Assembly,Night,46,42,4,synthetic
+WF-00604,2026-12-04,Chassis,Morning,47,45,2,synthetic
+WF-00605,2026-12-04,Chassis,Evening,54,52,2,synthetic
+WF-00606,2026-12-04,Chassis,Night,36,30,6,synthetic
+WF-00607,2026-12-04,Electrical,Morning,45,42,3,synthetic
+WF-00608,2026-12-04,Electrical,Evening,51,51,0,synthetic
+WF-00609,2026-12-04,Electrical,Night,50,50,0,synthetic
+WF-00610,2026-12-04,Final Assembly,Morning,56,45,11,synthetic
+WF-00611,2026-12-04,Final Assembly,Evening,43,39,4,synthetic
+WF-00612,2026-12-04,Final Assembly,Night,36,35,1,synthetic
+WF-00613,2026-12-05,Body Shop,Morning,50,48,2,synthetic
+WF-00614,2026-12-05,Body Shop,Evening,46,43,3,synthetic
+WF-00615,2026-12-05,Body Shop,Night,51,50,1,synthetic
+WF-00616,2026-12-05,Paint Shop,Morning,47,41,6,synthetic
+WF-00617,2026-12-05,Paint Shop,Evening,53,52,1,synthetic
+WF-00618,2026-12-05,Paint Shop,Night,35,31,4,synthetic
+WF-00619,2026-12-05,Engine Assembly,Morning,43,41,2,synthetic
+WF-00620,2026-12-05,Engine Assembly,Evening,49,46,3,synthetic
+WF-00621,2026-12-05,Engine Assembly,Night,42,40,2,synthetic
+WF-00622,2026-12-05,Chassis,Morning,41,39,2,synthetic
+WF-00623,2026-12-05,Chassis,Evening,56,52,4,synthetic
+WF-00624,2026-12-05,Chassis,Night,52,49,3,synthetic
+WF-00625,2026-12-05,Electrical,Morning,40,34,6,synthetic
+WF-00626,2026-12-05,Electrical,Evening,59,59,0,synthetic
+WF-00627,2026-12-05,Electrical,Night,51,49,2,synthetic
+WF-00628,2026-12-05,Final Assembly,Morning,51,48,3,synthetic
+WF-00629,2026-12-05,Final Assembly,Evening,47,44,3,synthetic
+WF-00630,2026-12-05,Final Assembly,Night,45,43,2,synthetic
+WF-00631,2026-12-06,Body Shop,Morning,46,43,3,synthetic
+WF-00632,2026-12-06,Body Shop,Evening,49,48,1,synthetic
+WF-00633,2026-12-06,Body Shop,Night,46,43,3,synthetic
+WF-00634,2026-12-06,Paint Shop,Morning,47,46,1,synthetic
+WF-00635,2026-12-06,Paint Shop,Evening,45,42,3,synthetic
+WF-00636,2026-12-06,Paint Shop,Night,42,39,3,synthetic
+WF-00637,2026-12-06,Engine Assembly,Morning,50,44,6,synthetic
+WF-00638,2026-12-06,Engine Assembly,Evening,45,41,4,synthetic
+WF-00639,2026-12-06,Engine Assembly,Night,39,36,3,synthetic
+WF-00640,2026-12-06,Chassis,Morning,38,35,3,synthetic
+WF-00641,2026-12-06,Chassis,Evening,51,48,3,synthetic
+WF-00642,2026-12-06,Chassis,Night,46,42,4,synthetic
+WF-00643,2026-12-06,Electrical,Morning,54,54,0,synthetic
+WF-00644,2026-12-06,Electrical,Evening,41,40,1,synthetic
+WF-00645,2026-12-06,Electrical,Night,32,29,3,synthetic
+WF-00646,2026-12-06,Final Assembly,Morning,49,48,1,synthetic
+WF-00647,2026-12-06,Final Assembly,Evening,40,40,0,synthetic
+WF-00648,2026-12-06,Final Assembly,Night,51,46,5,synthetic
+WF-00649,2026-12-07,Body Shop,Morning,41,36,5,synthetic
+WF-00650,2026-12-07,Body Shop,Evening,52,51,1,synthetic
+WF-00651,2026-12-07,Body Shop,Night,50,49,1,synthetic
+WF-00652,2026-12-07,Paint Shop,Morning,41,41,0,synthetic
+WF-00653,2026-12-07,Paint Shop,Evening,59,55,4,synthetic
+WF-00654,2026-12-07,Paint Shop,Night,33,29,4,synthetic
+WF-00655,2026-12-07,Engine Assembly,Morning,51,50,1,synthetic
+WF-00656,2026-12-07,Engine Assembly,Evening,38,37,1,synthetic
+WF-00657,2026-12-07,Engine Assembly,Night,51,50,1,synthetic
+WF-00658,2026-12-07,Chassis,Morning,40,39,1,synthetic
+WF-00659,2026-12-07,Chassis,Evening,39,31,8,synthetic
+WF-00660,2026-12-07,Chassis,Night,32,31,1,synthetic
+WF-00661,2026-12-07,Electrical,Morning,52,51,1,synthetic
+WF-00662,2026-12-07,Electrical,Evening,50,49,1,synthetic
+WF-00663,2026-12-07,Electrical,Night,53,51,2,synthetic
+WF-00664,2026-12-07,Final Assembly,Morning,48,46,2,synthetic
+WF-00665,2026-12-07,Final Assembly,Evening,52,43,9,synthetic
+WF-00666,2026-12-07,Final Assembly,Night,33,31,2,synthetic
+WF-00667,2026-12-08,Body Shop,Morning,43,36,7,synthetic
+WF-00668,2026-12-08,Body Shop,Evening,39,35,4,synthetic
+WF-00669,2026-12-08,Body Shop,Night,44,40,4,synthetic
+WF-00670,2026-12-08,Paint Shop,Morning,54,52,2,synthetic
+WF-00671,2026-12-08,Paint Shop,Evening,56,53,3,synthetic
+WF-00672,2026-12-08,Paint Shop,Night,38,31,7,synthetic
+WF-00673,2026-12-08,Engine Assembly,Morning,39,37,2,synthetic
+WF-00674,2026-12-08,Engine Assembly,Evening,51,48,3,synthetic
+WF-00675,2026-12-08,Engine Assembly,Night,53,51,2,synthetic
+WF-00676,2026-12-08,Chassis,Morning,44,41,3,synthetic
+WF-00677,2026-12-08,Chassis,Evening,39,37,2,synthetic
+WF-00678,2026-12-08,Chassis,Night,52,50,2,synthetic
+WF-00679,2026-12-08,Electrical,Morning,45,37,8,synthetic
+WF-00680,2026-12-08,Electrical,Evening,41,36,5,synthetic
+WF-00681,2026-12-08,Electrical,Night,51,51,0,synthetic
+WF-00682,2026-12-08,Final Assembly,Morning,45,42,3,synthetic
+WF-00683,2026-12-08,Final Assembly,Evening,53,49,4,synthetic
+WF-00684,2026-12-08,Final Assembly,Night,47,41,6,synthetic
+WF-00685,2026-12-09,Body Shop,Morning,44,43,1,synthetic
+WF-00686,2026-12-09,Body Shop,Evening,56,52,4,synthetic
+WF-00687,2026-12-09,Body Shop,Night,40,38,2,synthetic
+WF-00688,2026-12-09,Paint Shop,Morning,55,54,1,synthetic
+WF-00689,2026-12-09,Paint Shop,Evening,51,48,3,synthetic
+WF-00690,2026-12-09,Paint Shop,Night,45,43,2,synthetic
+WF-00691,2026-12-09,Engine Assembly,Morning,55,53,2,synthetic
+WF-00692,2026-12-09,Engine Assembly,Evening,53,52,1,synthetic
+WF-00693,2026-12-09,Engine Assembly,Night,36,31,5,synthetic
+WF-00694,2026-12-09,Chassis,Morning,42,40,2,synthetic
+WF-00695,2026-12-09,Chassis,Evening,44,43,1,synthetic
+WF-00696,2026-12-09,Chassis,Night,39,37,2,synthetic
+WF-00697,2026-12-09,Electrical,Morning,54,48,6,synthetic
+WF-00698,2026-12-09,Electrical,Evening,41,39,2,synthetic
+WF-00699,2026-12-09,Electrical,Night,47,46,1,synthetic
+WF-00700,2026-12-09,Final Assembly,Morning,54,48,6,synthetic
+WF-00701,2026-12-09,Final Assembly,Evening,58,52,6,synthetic
+WF-00702,2026-12-09,Final Assembly,Night,52,49,3,synthetic
+WF-00703,2026-12-10,Body Shop,Morning,49,47,2,synthetic
+WF-00704,2026-12-10,Body Shop,Evening,56,47,9,synthetic
+WF-00705,2026-12-10,Body Shop,Night,33,31,2,synthetic
+WF-00706,2026-12-10,Paint Shop,Morning,38,35,3,synthetic
+WF-00707,2026-12-10,Paint Shop,Evening,47,47,0,synthetic
+WF-00708,2026-12-10,Paint Shop,Night,36,35,1,synthetic
+WF-00709,2026-12-10,Engine Assembly,Morning,38,37,1,synthetic
+WF-00710,2026-12-10,Engine Assembly,Evening,40,37,3,synthetic
+WF-00711,2026-12-10,Engine Assembly,Night,46,45,1,synthetic
+WF-00712,2026-12-10,Chassis,Morning,40,37,3,synthetic
+WF-00713,2026-12-10,Chassis,Evening,58,55,3,synthetic
+WF-00714,2026-12-10,Chassis,Night,36,36,0,synthetic
+WF-00715,2026-12-10,Electrical,Morning,46,42,4,synthetic
+WF-00716,2026-12-10,Electrical,Evening,45,42,3,synthetic
+WF-00717,2026-12-10,Electrical,Night,51,49,2,synthetic
+WF-00718,2026-12-10,Final Assembly,Morning,43,41,2,synthetic
+WF-00719,2026-12-10,Final Assembly,Evening,50,48,2,synthetic
+WF-00720,2026-12-10,Final Assembly,Night,37,34,3,synthetic
+WF-00721,2026-12-11,Body Shop,Morning,48,46,2,synthetic
+WF-00722,2026-12-11,Body Shop,Evening,46,43,3,synthetic
+WF-00723,2026-12-11,Body Shop,Night,36,35,1,synthetic
+WF-00724,2026-12-11,Paint Shop,Morning,59,57,2,synthetic
+WF-00725,2026-12-11,Paint Shop,Evening,44,42,2,synthetic
+WF-00726,2026-12-11,Paint Shop,Night,37,35,2,synthetic
+WF-00727,2026-12-11,Engine Assembly,Morning,40,36,4,synthetic
+WF-00728,2026-12-11,Engine Assembly,Evening,59,55,4,synthetic
+WF-00729,2026-12-11,Engine Assembly,Night,48,43,5,synthetic
+WF-00730,2026-12-11,Chassis,Morning,38,34,4,synthetic
+WF-00731,2026-12-11,Chassis,Evening,59,58,1,synthetic
+WF-00732,2026-12-11,Chassis,Night,33,30,3,synthetic
+WF-00733,2026-12-11,Electrical,Morning,45,41,4,synthetic
+WF-00734,2026-12-11,Electrical,Evening,52,49,3,synthetic
+WF-00735,2026-12-11,Electrical,Night,48,46,2,synthetic
+WF-00736,2026-12-11,Final Assembly,Morning,42,39,3,synthetic
+WF-00737,2026-12-11,Final Assembly,Evening,40,35,5,synthetic
+WF-00738,2026-12-11,Final Assembly,Night,53,43,10,synthetic
+WF-00739,2026-12-12,Body Shop,Morning,58,49,9,synthetic
+WF-00740,2026-12-12,Body Shop,Evening,50,49,1,synthetic
+WF-00741,2026-12-12,Body Shop,Night,42,40,2,synthetic
+WF-00742,2026-12-12,Paint Shop,Morning,51,47,4,synthetic
+WF-00743,2026-12-12,Paint Shop,Evening,41,39,2,synthetic
+WF-00744,2026-12-12,Paint Shop,Night,41,38,3,synthetic
+WF-00745,2026-12-12,Engine Assembly,Morning,58,55,3,synthetic
+WF-00746,2026-12-12,Engine Assembly,Evening,38,34,4,synthetic
+WF-00747,2026-12-12,Engine Assembly,Night,50,47,3,synthetic
+WF-00748,2026-12-12,Chassis,Morning,40,36,4,synthetic
+WF-00749,2026-12-12,Chassis,Evening,43,39,4,synthetic
+WF-00750,2026-12-12,Chassis,Night,45,41,4,synthetic
+WF-00751,2026-12-12,Electrical,Morning,59,56,3,synthetic
+WF-00752,2026-12-12,Electrical,Evening,42,41,1,synthetic
+WF-00753,2026-12-12,Electrical,Night,38,37,1,synthetic
+WF-00754,2026-12-12,Final Assembly,Morning,49,44,5,synthetic
+WF-00755,2026-12-12,Final Assembly,Evening,50,46,4,synthetic
+WF-00756,2026-12-12,Final Assembly,Night,51,47,4,synthetic
+WF-00757,2026-12-13,Body Shop,Morning,56,45,11,synthetic
+WF-00758,2026-12-13,Body Shop,Evening,41,41,0,synthetic
+WF-00759,2026-12-13,Body Shop,Night,48,45,3,synthetic
+WF-00760,2026-12-13,Paint Shop,Morning,39,38,1,synthetic
+WF-00761,2026-12-13,Paint Shop,Evening,49,47,2,synthetic
+WF-00762,2026-12-13,Paint Shop,Night,50,48,2,synthetic
+WF-00763,2026-12-13,Engine Assembly,Morning,45,44,1,synthetic
+WF-00764,2026-12-13,Engine Assembly,Evening,56,51,5,synthetic
+WF-00765,2026-12-13,Engine Assembly,Night,45,41,4,synthetic
+WF-00766,2026-12-13,Chassis,Morning,51,46,5,synthetic
+WF-00767,2026-12-13,Chassis,Evening,45,45,0,synthetic
+WF-00768,2026-12-13,Chassis,Night,33,27,6,synthetic
+WF-00769,2026-12-13,Electrical,Morning,41,37,4,synthetic
+WF-00770,2026-12-13,Electrical,Evening,44,39,5,synthetic
+WF-00771,2026-12-13,Electrical,Night,51,49,2,synthetic
+WF-00772,2026-12-13,Final Assembly,Morning,55,51,4,synthetic
+WF-00773,2026-12-13,Final Assembly,Evening,54,52,2,synthetic
+WF-00774,2026-12-13,Final Assembly,Night,40,38,2,synthetic
+WF-00775,2026-12-14,Body Shop,Morning,47,47,0,synthetic
+WF-00776,2026-12-14,Body Shop,Evening,43,43,0,synthetic
+WF-00777,2026-12-14,Body Shop,Night,37,27,10,synthetic
+WF-00778,2026-12-14,Paint Shop,Morning,58,56,2,synthetic
+WF-00779,2026-12-14,Paint Shop,Evening,53,51,2,synthetic
+WF-00780,2026-12-14,Paint Shop,Night,47,42,5,synthetic
+WF-00781,2026-12-14,Engine Assembly,Morning,55,50,5,synthetic
+WF-00782,2026-12-14,Engine Assembly,Evening,57,55,2,synthetic
+WF-00783,2026-12-14,Engine Assembly,Night,46,42,4,synthetic
+WF-00784,2026-12-14,Chassis,Morning,49,43,6,synthetic
+WF-00785,2026-12-14,Chassis,Evening,45,38,7,synthetic
+WF-00786,2026-12-14,Chassis,Night,48,44,4,synthetic
+WF-00787,2026-12-14,Electrical,Morning,40,39,1,synthetic
+WF-00788,2026-12-14,Electrical,Evening,41,38,3,synthetic
+WF-00789,2026-12-14,Electrical,Night,40,38,2,synthetic
+WF-00790,2026-12-14,Final Assembly,Morning,52,51,1,synthetic
+WF-00791,2026-12-14,Final Assembly,Evening,57,55,2,synthetic
+WF-00792,2026-12-14,Final Assembly,Night,51,49,2,synthetic
+WF-00793,2026-12-15,Body Shop,Morning,52,48,4,synthetic
+WF-00794,2026-12-15,Body Shop,Evening,50,47,3,synthetic
+WF-00795,2026-12-15,Body Shop,Night,53,48,5,synthetic
+WF-00796,2026-12-15,Paint Shop,Morning,43,36,7,synthetic
+WF-00797,2026-12-15,Paint Shop,Evening,40,38,2,synthetic
+WF-00798,2026-12-15,Paint Shop,Night,34,33,1,synthetic
+WF-00799,2026-12-15,Engine Assembly,Morning,39,37,2,synthetic
+WF-00800,2026-12-15,Engine Assembly,Evening,41,39,2,synthetic
+WF-00801,2026-12-15,Engine Assembly,Night,36,33,3,synthetic
+WF-00802,2026-12-15,Chassis,Morning,42,41,1,synthetic
+WF-00803,2026-12-15,Chassis,Evening,54,53,1,synthetic
+WF-00804,2026-12-15,Chassis,Night,50,47,3,synthetic
+WF-00805,2026-12-15,Electrical,Morning,53,51,2,synthetic
+WF-00806,2026-12-15,Electrical,Evening,55,55,0,synthetic
+WF-00807,2026-12-15,Electrical,Night,36,36,0,synthetic
+WF-00808,2026-12-15,Final Assembly,Morning,56,54,2,synthetic
+WF-00809,2026-12-15,Final Assembly,Evening,43,40,3,synthetic
+WF-00810,2026-12-15,Final Assembly,Night,51,49,2,synthetic
+WF-00811,2026-12-16,Body Shop,Morning,50,45,5,synthetic
+WF-00812,2026-12-16,Body Shop,Evening,43,42,1,synthetic
+WF-00813,2026-12-16,Body Shop,Night,35,33,2,synthetic
+WF-00814,2026-12-16,Paint Shop,Morning,54,51,3,synthetic
+WF-00815,2026-12-16,Paint Shop,Evening,40,39,1,synthetic
+WF-00816,2026-12-16,Paint Shop,Night,53,52,1,synthetic
+WF-00817,2026-12-16,Engine Assembly,Morning,43,41,2,synthetic
+WF-00818,2026-12-16,Engine Assembly,Evening,50,47,3,synthetic
+WF-00819,2026-12-16,Engine Assembly,Night,40,38,2,synthetic
+WF-00820,2026-12-16,Chassis,Morning,55,52,3,synthetic
+WF-00821,2026-12-16,Chassis,Evening,43,42,1,synthetic
+WF-00822,2026-12-16,Chassis,Night,42,39,3,synthetic
+WF-00823,2026-12-16,Electrical,Morning,47,46,1,synthetic
+WF-00824,2026-12-16,Electrical,Evening,52,51,1,synthetic
+WF-00825,2026-12-16,Electrical,Night,35,32,3,synthetic
+WF-00826,2026-12-16,Final Assembly,Morning,44,41,3,synthetic
+WF-00827,2026-12-16,Final Assembly,Evening,54,50,4,synthetic
+WF-00828,2026-12-16,Final Assembly,Night,43,41,2,synthetic
+WF-00829,2026-12-17,Body Shop,Morning,40,35,5,synthetic
+WF-00830,2026-12-17,Body Shop,Evening,49,47,2,synthetic
+WF-00831,2026-12-17,Body Shop,Night,42,36,6,synthetic
+WF-00832,2026-12-17,Paint Shop,Morning,53,51,2,synthetic
+WF-00833,2026-12-17,Paint Shop,Evening,51,50,1,synthetic
+WF-00834,2026-12-17,Paint Shop,Night,44,37,7,synthetic
+WF-00835,2026-12-17,Engine Assembly,Morning,41,40,1,synthetic
+WF-00836,2026-12-17,Engine Assembly,Evening,51,41,10,synthetic
+WF-00837,2026-12-17,Engine Assembly,Night,47,45,2,synthetic
+WF-00838,2026-12-17,Chassis,Morning,40,39,1,synthetic
+WF-00839,2026-12-17,Chassis,Evening,44,40,4,synthetic
+WF-00840,2026-12-17,Chassis,Night,32,30,2,synthetic
+WF-00841,2026-12-17,Electrical,Morning,54,51,3,synthetic
+WF-00842,2026-12-17,Electrical,Evening,55,54,1,synthetic
+WF-00843,2026-12-17,Electrical,Night,41,38,3,synthetic
+WF-00844,2026-12-17,Final Assembly,Morning,49,49,0,synthetic
+WF-00845,2026-12-17,Final Assembly,Evening,46,45,1,synthetic
+WF-00846,2026-12-17,Final Assembly,Night,32,28,4,synthetic
+WF-00847,2026-12-18,Body Shop,Morning,58,55,3,synthetic
+WF-00848,2026-12-18,Body Shop,Evening,46,45,1,synthetic
+WF-00849,2026-12-18,Body Shop,Night,39,39,0,synthetic
+WF-00850,2026-12-18,Paint Shop,Morning,58,58,0,synthetic
+WF-00851,2026-12-18,Paint Shop,Evening,38,34,4,synthetic
+WF-00852,2026-12-18,Paint Shop,Night,36,34,2,synthetic
+WF-00853,2026-12-18,Engine Assembly,Morning,40,39,1,synthetic
+WF-00854,2026-12-18,Engine Assembly,Evening,50,47,3,synthetic
+WF-00855,2026-12-18,Engine Assembly,Night,32,32,0,synthetic
+WF-00856,2026-12-18,Chassis,Morning,54,53,1,synthetic
+WF-00857,2026-12-18,Chassis,Evening,40,38,2,synthetic
+WF-00858,2026-12-18,Chassis,Night,45,43,2,synthetic
+WF-00859,2026-12-18,Electrical,Morning,49,46,3,synthetic
+WF-00860,2026-12-18,Electrical,Evening,50,47,3,synthetic
+WF-00861,2026-12-18,Electrical,Night,52,51,1,synthetic
+WF-00862,2026-12-18,Final Assembly,Morning,51,48,3,synthetic
+WF-00863,2026-12-18,Final Assembly,Evening,48,46,2,synthetic
+WF-00864,2026-12-18,Final Assembly,Night,40,40,0,synthetic
+WF-00865,2026-12-19,Body Shop,Morning,49,47,2,synthetic
+WF-00866,2026-12-19,Body Shop,Evening,46,45,1,synthetic
+WF-00867,2026-12-19,Body Shop,Night,53,52,1,synthetic
+WF-00868,2026-12-19,Paint Shop,Morning,38,35,3,synthetic
+WF-00869,2026-12-19,Paint Shop,Evening,44,42,2,synthetic
+WF-00870,2026-12-19,Paint Shop,Night,39,38,1,synthetic
+WF-00871,2026-12-19,Engine Assembly,Morning,53,52,1,synthetic
+WF-00872,2026-12-19,Engine Assembly,Evening,42,38,4,synthetic
+WF-00873,2026-12-19,Engine Assembly,Night,48,44,4,synthetic
+WF-00874,2026-12-19,Chassis,Morning,58,55,3,synthetic
+WF-00875,2026-12-19,Chassis,Evening,43,39,4,synthetic
+WF-00876,2026-12-19,Chassis,Night,32,28,4,synthetic
+WF-00877,2026-12-19,Electrical,Morning,38,29,9,synthetic
+WF-00878,2026-12-19,Electrical,Evening,53,53,0,synthetic
+WF-00879,2026-12-19,Electrical,Night,53,44,9,synthetic
+WF-00880,2026-12-19,Final Assembly,Morning,49,47,2,synthetic
+WF-00881,2026-12-19,Final Assembly,Evening,40,38,2,synthetic
+WF-00882,2026-12-19,Final Assembly,Night,41,37,4,synthetic
+WF-00883,2026-12-20,Body Shop,Morning,44,42,2,synthetic
+WF-00884,2026-12-20,Body Shop,Evening,41,41,0,synthetic
+WF-00885,2026-12-20,Body Shop,Night,35,35,0,synthetic
+WF-00886,2026-12-20,Paint Shop,Morning,56,53,3,synthetic
+WF-00887,2026-12-20,Paint Shop,Evening,44,37,7,synthetic
+WF-00888,2026-12-20,Paint Shop,Night,35,34,1,synthetic
+WF-00889,2026-12-20,Engine Assembly,Morning,56,54,2,synthetic
+WF-00890,2026-12-20,Engine Assembly,Evening,48,44,4,synthetic
+WF-00891,2026-12-20,Engine Assembly,Night,34,29,5,synthetic
+WF-00892,2026-12-20,Chassis,Morning,39,39,0,synthetic
+WF-00893,2026-12-20,Chassis,Evening,41,40,1,synthetic
+WF-00894,2026-12-20,Chassis,Night,49,44,5,synthetic
+WF-00895,2026-12-20,Electrical,Morning,48,44,4,synthetic
+WF-00896,2026-12-20,Electrical,Evening,47,44,3,synthetic
+WF-00897,2026-12-20,Electrical,Night,46,41,5,synthetic
+WF-00898,2026-12-20,Final Assembly,Morning,39,39,0,synthetic
+WF-00899,2026-12-20,Final Assembly,Evening,55,53,2,synthetic
+WF-00900,2026-12-20,Final Assembly,Night,42,42,0,synthetic
+WF-00901,2026-12-21,Body Shop,Morning,46,43,3,synthetic
+WF-00902,2026-12-21,Body Shop,Evening,53,51,2,synthetic
+WF-00903,2026-12-21,Body Shop,Night,42,38,4,synthetic
+WF-00904,2026-12-21,Paint Shop,Morning,39,34,5,synthetic
+WF-00905,2026-12-21,Paint Shop,Evening,40,36,4,synthetic
+WF-00906,2026-12-21,Paint Shop,Night,49,47,2,synthetic
+WF-00907,2026-12-21,Engine Assembly,Morning,45,44,1,synthetic
+WF-00908,2026-12-21,Engine Assembly,Evening,53,50,3,synthetic
+WF-00909,2026-12-21,Engine Assembly,Night,39,36,3,synthetic
+WF-00910,2026-12-21,Chassis,Morning,56,52,4,synthetic
+WF-00911,2026-12-21,Chassis,Evening,43,41,2,synthetic
+WF-00912,2026-12-21,Chassis,Night,40,37,3,synthetic
+WF-00913,2026-12-21,Electrical,Morning,39,35,4,synthetic
+WF-00914,2026-12-21,Electrical,Evening,43,41,2,synthetic
+WF-00915,2026-12-21,Electrical,Night,42,27,15,synthetic
+WF-00916,2026-12-21,Final Assembly,Morning,41,33,8,synthetic
+WF-00917,2026-12-21,Final Assembly,Evening,58,56,2,synthetic
+WF-00918,2026-12-21,Final Assembly,Night,51,48,3,synthetic
+WF-00919,2026-12-22,Body Shop,Morning,44,38,6,synthetic
+WF-00920,2026-12-22,Body Shop,Evening,59,55,4,synthetic
+WF-00921,2026-12-22,Body Shop,Night,36,35,1,synthetic
+WF-00922,2026-12-22,Paint Shop,Morning,57,55,2,synthetic
+WF-00923,2026-12-22,Paint Shop,Evening,50,44,6,synthetic
+WF-00924,2026-12-22,Paint Shop,Night,45,43,2,synthetic
+WF-00925,2026-12-22,Engine Assembly,Morning,40,38,2,synthetic
+WF-00926,2026-12-22,Engine Assembly,Evening,38,35,3,synthetic
+WF-00927,2026-12-22,Engine Assembly,Night,41,33,8,synthetic
+WF-00928,2026-12-22,Chassis,Morning,38,33,5,synthetic
+WF-00929,2026-12-22,Chassis,Evening,44,42,2,synthetic
+WF-00930,2026-12-22,Chassis,Night,34,32,2,synthetic
+WF-00931,2026-12-22,Electrical,Morning,51,48,3,synthetic
+WF-00932,2026-12-22,Electrical,Evening,58,52,6,synthetic
+WF-00933,2026-12-22,Electrical,Night,32,28,4,synthetic
+WF-00934,2026-12-22,Final Assembly,Morning,41,39,2,synthetic
+WF-00935,2026-12-22,Final Assembly,Evening,43,38,5,synthetic
+WF-00936,2026-12-22,Final Assembly,Night,46,43,3,synthetic
+WF-00937,2026-12-23,Body Shop,Morning,46,42,4,synthetic
+WF-00938,2026-12-23,Body Shop,Evening,56,53,3,synthetic
+WF-00939,2026-12-23,Body Shop,Night,32,22,10,synthetic
+WF-00940,2026-12-23,Paint Shop,Morning,38,37,1,synthetic
+WF-00941,2026-12-23,Paint Shop,Evening,43,40,3,synthetic
+WF-00942,2026-12-23,Paint Shop,Night,53,52,1,synthetic
+WF-00943,2026-12-23,Engine Assembly,Morning,52,48,4,synthetic
+WF-00944,2026-12-23,Engine Assembly,Evening,47,44,3,synthetic
+WF-00945,2026-12-23,Engine Assembly,Night,51,46,5,synthetic
+WF-00946,2026-12-23,Chassis,Morning,58,56,2,synthetic
+WF-00947,2026-12-23,Chassis,Evening,52,50,2,synthetic
+WF-00948,2026-12-23,Chassis,Night,48,44,4,synthetic
+WF-00949,2026-12-23,Electrical,Morning,41,40,1,synthetic
+WF-00950,2026-12-23,Electrical,Evening,59,54,5,synthetic
+WF-00951,2026-12-23,Electrical,Night,43,42,1,synthetic
+WF-00952,2026-12-23,Final Assembly,Morning,47,43,4,synthetic
+WF-00953,2026-12-23,Final Assembly,Evening,41,38,3,synthetic
+WF-00954,2026-12-23,Final Assembly,Night,52,48,4,synthetic
+WF-00955,2026-12-24,Body Shop,Morning,39,39,0,synthetic
+WF-00956,2026-12-24,Body Shop,Evening,56,55,1,synthetic
+WF-00957,2026-12-24,Body Shop,Night,41,39,2,synthetic
+WF-00958,2026-12-24,Paint Shop,Morning,56,54,2,synthetic
+WF-00959,2026-12-24,Paint Shop,Evening,49,45,4,synthetic
+WF-00960,2026-12-24,Paint Shop,Night,52,38,14,synthetic
+WF-00961,2026-12-24,Engine Assembly,Morning,45,44,1,synthetic
+WF-00962,2026-12-24,Engine Assembly,Evening,48,44,4,synthetic
+WF-00963,2026-12-24,Engine Assembly,Night,40,37,3,synthetic
+WF-00964,2026-12-24,Chassis,Morning,47,44,3,synthetic
+WF-00965,2026-12-24,Chassis,Evening,56,51,5,synthetic
+WF-00966,2026-12-24,Chassis,Night,34,33,1,synthetic
+WF-00967,2026-12-24,Electrical,Morning,48,46,2,synthetic
+WF-00968,2026-12-24,Electrical,Evening,53,46,7,synthetic
+WF-00969,2026-12-24,Electrical,Night,37,36,1,synthetic
+WF-00970,2026-12-24,Final Assembly,Morning,38,30,8,synthetic
+WF-00971,2026-12-24,Final Assembly,Evening,42,41,1,synthetic
+WF-00972,2026-12-24,Final Assembly,Night,49,46,3,synthetic
+WF-00973,2026-12-25,Body Shop,Morning,53,52,1,synthetic
+WF-00974,2026-12-25,Body Shop,Evening,56,55,1,synthetic
+WF-00975,2026-12-25,Body Shop,Night,32,32,0,synthetic
+WF-00976,2026-12-25,Paint Shop,Morning,39,34,5,synthetic
+WF-00977,2026-12-25,Paint Shop,Evening,44,40,4,synthetic
+WF-00978,2026-12-25,Paint Shop,Night,43,41,2,synthetic
+WF-00979,2026-12-25,Engine Assembly,Morning,56,53,3,synthetic
+WF-00980,2026-12-25,Engine Assembly,Evening,56,54,2,synthetic
+WF-00981,2026-12-25,Engine Assembly,Night,37,34,3,synthetic
+WF-00982,2026-12-25,Chassis,Morning,45,43,2,synthetic
+WF-00983,2026-12-25,Chassis,Evening,40,36,4,synthetic
+WF-00984,2026-12-25,Chassis,Night,42,38,4,synthetic
+WF-00985,2026-12-25,Electrical,Morning,50,50,0,synthetic
+WF-00986,2026-12-25,Electrical,Evening,47,43,4,synthetic
+WF-00987,2026-12-25,Electrical,Night,42,39,3,synthetic
+WF-00988,2026-12-25,Final Assembly,Morning,40,38,2,synthetic
+WF-00989,2026-12-25,Final Assembly,Evening,57,55,2,synthetic
+WF-00990,2026-12-25,Final Assembly,Night,42,41,1,synthetic
+WF-00991,2026-12-26,Body Shop,Morning,51,47,4,synthetic
+WF-00992,2026-12-26,Body Shop,Evening,56,52,4,synthetic
+WF-00993,2026-12-26,Body Shop,Night,40,39,1,synthetic
+WF-00994,2026-12-26,Paint Shop,Morning,47,46,1,synthetic
+WF-00995,2026-12-26,Paint Shop,Evening,43,35,8,synthetic
+WF-00996,2026-12-26,Paint Shop,Night,38,34,4,synthetic
+WF-00997,2026-12-26,Engine Assembly,Morning,44,44,0,synthetic
+WF-00998,2026-12-26,Engine Assembly,Evening,39,38,1,synthetic
+WF-00999,2026-12-26,Engine Assembly,Night,40,37,3,synthetic
+WF-01000,2026-12-26,Chassis,Morning,51,47,4,synthetic
+WF-01001,2026-12-26,Chassis,Evening,45,42,3,synthetic
+WF-01002,2026-12-26,Chassis,Night,49,38,11,synthetic
+WF-01003,2026-12-26,Electrical,Morning,58,56,2,synthetic
+WF-01004,2026-12-26,Electrical,Evening,59,56,3,synthetic
+WF-01005,2026-12-26,Electrical,Night,33,32,1,synthetic
+WF-01006,2026-12-26,Final Assembly,Morning,46,42,4,synthetic
+WF-01007,2026-12-26,Final Assembly,Evening,43,40,3,synthetic
+WF-01008,2026-12-26,Final Assembly,Night,50,47,3,synthetic
+WF-01009,2026-12-27,Body Shop,Morning,40,39,1,synthetic
+WF-01010,2026-12-27,Body Shop,Evening,50,45,5,synthetic
+WF-01011,2026-12-27,Body Shop,Night,33,31,2,synthetic
+WF-01012,2026-12-27,Paint Shop,Morning,58,56,2,synthetic
+WF-01013,2026-12-27,Paint Shop,Evening,53,51,2,synthetic
+WF-01014,2026-12-27,Paint Shop,Night,43,41,2,synthetic
+WF-01015,2026-12-27,Engine Assembly,Morning,59,58,1,synthetic
+WF-01016,2026-12-27,Engine Assembly,Evening,58,56,2,synthetic
+WF-01017,2026-12-27,Engine Assembly,Night,46,42,4,synthetic
+WF-01018,2026-12-27,Chassis,Morning,56,54,2,synthetic
+WF-01019,2026-12-27,Chassis,Evening,43,36,7,synthetic
+WF-01020,2026-12-27,Chassis,Night,33,33,0,synthetic
+WF-01021,2026-12-27,Electrical,Morning,51,49,2,synthetic
+WF-01022,2026-12-27,Electrical,Evening,42,38,4,synthetic
+WF-01023,2026-12-27,Electrical,Night,32,31,1,synthetic
+WF-01024,2026-12-27,Final Assembly,Morning,45,44,1,synthetic
+WF-01025,2026-12-27,Final Assembly,Evening,45,44,1,synthetic
+WF-01026,2026-12-27,Final Assembly,Night,36,34,2,synthetic
+WF-01027,2026-12-28,Body Shop,Morning,44,44,0,synthetic
+WF-01028,2026-12-28,Body Shop,Evening,49,45,4,synthetic
+WF-01029,2026-12-28,Body Shop,Night,34,32,2,synthetic
+WF-01030,2026-12-28,Paint Shop,Morning,45,43,2,synthetic
+WF-01031,2026-12-28,Paint Shop,Evening,59,54,5,synthetic
+WF-01032,2026-12-28,Paint Shop,Night,33,30,3,synthetic
+WF-01033,2026-12-28,Engine Assembly,Morning,48,48,0,synthetic
+WF-01034,2026-12-28,Engine Assembly,Evening,45,44,1,synthetic
+WF-01035,2026-12-28,Engine Assembly,Night,34,33,1,synthetic
+WF-01036,2026-12-28,Chassis,Morning,40,36,4,synthetic
+WF-01037,2026-12-28,Chassis,Evening,56,42,14,synthetic
+WF-01038,2026-12-28,Chassis,Night,38,31,7,synthetic
+WF-01039,2026-12-28,Electrical,Morning,49,47,2,synthetic
+WF-01040,2026-12-28,Electrical,Evening,58,50,8,synthetic
+WF-01041,2026-12-28,Electrical,Night,37,34,3,synthetic
+WF-01042,2026-12-28,Final Assembly,Morning,53,46,7,synthetic
+WF-01043,2026-12-28,Final Assembly,Evening,57,50,7,synthetic
+WF-01044,2026-12-28,Final Assembly,Night,45,43,2,synthetic
+WF-01045,2026-12-29,Body Shop,Morning,58,56,2,synthetic
+WF-01046,2026-12-29,Body Shop,Evening,50,44,6,synthetic
+WF-01047,2026-12-29,Body Shop,Night,47,42,5,synthetic
+WF-01048,2026-12-29,Paint Shop,Morning,56,51,5,synthetic
+WF-01049,2026-12-29,Paint Shop,Evening,50,49,1,synthetic
+WF-01050,2026-12-29,Paint Shop,Night,33,27,6,synthetic
+WF-01051,2026-12-29,Engine Assembly,Morning,49,43,6,synthetic
+WF-01052,2026-12-29,Engine Assembly,Evening,54,50,4,synthetic
+WF-01053,2026-12-29,Engine Assembly,Night,44,35,9,synthetic
+WF-01054,2026-12-29,Chassis,Morning,49,43,6,synthetic
+WF-01055,2026-12-29,Chassis,Evening,42,38,4,synthetic
+WF-01056,2026-12-29,Chassis,Night,43,42,1,synthetic
+WF-01057,2026-12-29,Electrical,Morning,48,46,2,synthetic
+WF-01058,2026-12-29,Electrical,Evening,40,36,4,synthetic
+WF-01059,2026-12-29,Electrical,Night,40,37,3,synthetic
+WF-01060,2026-12-29,Final Assembly,Morning,39,37,2,synthetic
+WF-01061,2026-12-29,Final Assembly,Evening,59,58,1,synthetic
+WF-01062,2026-12-29,Final Assembly,Night,53,52,1,synthetic
+WF-01063,2026-12-30,Body Shop,Morning,39,37,2,synthetic
+WF-01064,2026-12-30,Body Shop,Evening,46,45,1,synthetic
+WF-01065,2026-12-30,Body Shop,Night,51,50,1,synthetic
+WF-01066,2026-12-30,Paint Shop,Morning,38,33,5,synthetic
+WF-01067,2026-12-30,Paint Shop,Evening,40,39,1,synthetic
+WF-01068,2026-12-30,Paint Shop,Night,46,43,3,synthetic
+WF-01069,2026-12-30,Engine Assembly,Morning,47,38,9,synthetic
+WF-01070,2026-12-30,Engine Assembly,Evening,59,58,1,synthetic
+WF-01071,2026-12-30,Engine Assembly,Night,40,36,4,synthetic
+WF-01072,2026-12-30,Chassis,Morning,48,46,2,synthetic
+WF-01073,2026-12-30,Chassis,Evening,55,53,2,synthetic
+WF-01074,2026-12-30,Chassis,Night,32,32,0,synthetic
+WF-01075,2026-12-30,Electrical,Morning,55,55,0,synthetic
+WF-01076,2026-12-30,Electrical,Evening,43,40,3,synthetic
+WF-01077,2026-12-30,Electrical,Night,52,47,5,synthetic
+WF-01078,2026-12-30,Final Assembly,Morning,59,56,3,synthetic
+WF-01079,2026-12-30,Final Assembly,Evening,52,48,4,synthetic
+WF-01080,2026-12-30,Final Assembly,Night,32,29,3,synthetic

@@ -1,0 +1,98 @@
+delivery_id,material_id,supplier_id,material_name,department,expected_delivery_date,actual_delivery_date,supplier_status,data_source
+DEL-0001,MAT-001,SUP-08,Steel Coil,Body Shop,2026-12-08,2026-12-08,On Time,synthetic
+DEL-0002,MAT-001,SUP-08,Steel Coil,Body Shop,2026-12-26,,Pending,synthetic
+DEL-0003,MAT-001,SUP-08,Steel Coil,Body Shop,2026-11-25,2026-11-24,On Time,synthetic
+DEL-0004,MAT-001,SUP-08,Steel Coil,Body Shop,2026-11-19,2026-11-18,On Time,synthetic
+DEL-0005,MAT-001,SUP-08,Steel Coil,Body Shop,2026-11-05,2026-11-09,Delayed,synthetic
+DEL-0006,MAT-002,SUP-10,Aluminium Sheet,Body Shop,2026-11-21,2026-11-21,On Time,synthetic
+DEL-0007,MAT-002,SUP-10,Aluminium Sheet,Body Shop,2026-12-11,2026-12-10,On Time,synthetic
+DEL-0008,MAT-002,SUP-10,Aluminium Sheet,Body Shop,2026-11-03,2026-11-03,On Time,synthetic
+DEL-0009,MAT-002,SUP-10,Aluminium Sheet,Body Shop,2026-12-24,2026-12-24,On Time,synthetic
+DEL-0010,MAT-003,SUP-10,Weld Wire,Body Shop,2026-11-28,2026-11-27,On Time,synthetic
+DEL-0011,MAT-003,SUP-10,Weld Wire,Body Shop,2026-11-11,2026-11-14,Delayed,synthetic
+DEL-0012,MAT-003,SUP-10,Weld Wire,Body Shop,2026-12-13,2026-12-13,On Time,synthetic
+DEL-0013,MAT-003,SUP-10,Weld Wire,Body Shop,2026-11-24,2026-11-24,On Time,synthetic
+DEL-0014,MAT-003,SUP-10,Weld Wire,Body Shop,2026-11-09,2026-11-08,On Time,synthetic
+DEL-0015,MAT-004,SUP-03,Body Panel Set,Body Shop,2026-12-25,2026-12-25,On Time,synthetic
+DEL-0016,MAT-004,SUP-03,Body Panel Set,Body Shop,2026-12-09,2026-12-08,On Time,synthetic
+DEL-0017,MAT-004,SUP-03,Body Panel Set,Body Shop,2026-11-25,2026-11-25,On Time,synthetic
+DEL-0018,MAT-004,SUP-03,Body Panel Set,Body Shop,2026-11-08,2026-11-08,On Time,synthetic
+DEL-0019,MAT-004,SUP-03,Body Panel Set,Body Shop,2026-12-11,2026-12-10,On Time,synthetic
+DEL-0020,MAT-005,SUP-03,Paint Primer,Paint Shop,2026-11-19,2026-11-19,On Time,synthetic
+DEL-0021,MAT-005,SUP-03,Paint Primer,Paint Shop,2026-12-19,2026-12-19,On Time,synthetic
+DEL-0022,MAT-005,SUP-03,Paint Primer,Paint Shop,2026-12-27,,Pending,synthetic
+DEL-0023,MAT-005,SUP-03,Paint Primer,Paint Shop,2026-12-22,2026-12-22,On Time,synthetic
+DEL-0024,MAT-006,SUP-12,Base Coat Paint,Paint Shop,2026-12-23,2026-12-23,On Time,synthetic
+DEL-0025,MAT-006,SUP-12,Base Coat Paint,Paint Shop,2026-11-17,2026-11-17,On Time,synthetic
+DEL-0026,MAT-006,SUP-12,Base Coat Paint,Paint Shop,2026-12-25,2026-12-24,On Time,synthetic
+DEL-0027,MAT-007,SUP-07,Clear Coat,Paint Shop,2026-12-03,2026-12-02,On Time,synthetic
+DEL-0028,MAT-007,SUP-07,Clear Coat,Paint Shop,2026-12-28,2026-12-28,On Time,synthetic
+DEL-0029,MAT-007,SUP-07,Clear Coat,Paint Shop,2026-12-08,2026-12-07,On Time,synthetic
+DEL-0030,MAT-007,SUP-07,Clear Coat,Paint Shop,2026-12-29,,Pending,synthetic
+DEL-0031,MAT-007,SUP-07,Clear Coat,Paint Shop,2026-11-27,2026-11-26,On Time,synthetic
+DEL-0032,MAT-008,SUP-06,Sealant,Paint Shop,2026-11-25,2026-11-24,On Time,synthetic
+DEL-0033,MAT-008,SUP-06,Sealant,Paint Shop,2026-12-07,2026-12-07,On Time,synthetic
+DEL-0034,MAT-008,SUP-06,Sealant,Paint Shop,2026-12-27,2026-12-26,On Time,synthetic
+DEL-0035,MAT-008,SUP-06,Sealant,Paint Shop,2026-12-03,2026-12-03,On Time,synthetic
+DEL-0036,MAT-009,SUP-04,Engine Block Casting,Engine Assembly,2026-12-19,2026-12-19,On Time,synthetic
+DEL-0037,MAT-009,SUP-04,Engine Block Casting,Engine Assembly,2026-11-25,2026-12-03,Delayed,synthetic
+DEL-0038,MAT-009,SUP-04,Engine Block Casting,Engine Assembly,2026-11-19,2026-11-26,Delayed,synthetic
+DEL-0039,MAT-009,SUP-04,Engine Block Casting,Engine Assembly,2026-11-02,2026-11-01,On Time,synthetic
+DEL-0040,MAT-010,SUP-08,Piston Set,Engine Assembly,2026-12-16,2026-12-15,On Time,synthetic
+DEL-0041,MAT-010,SUP-08,Piston Set,Engine Assembly,2026-11-28,2026-11-27,On Time,synthetic
+DEL-0042,MAT-010,SUP-08,Piston Set,Engine Assembly,2026-12-09,2026-12-09,On Time,synthetic
+DEL-0043,MAT-011,SUP-10,Crankshaft,Engine Assembly,2026-11-28,2026-11-27,On Time,synthetic
+DEL-0044,MAT-011,SUP-10,Crankshaft,Engine Assembly,2026-11-18,2026-11-18,On Time,synthetic
+DEL-0045,MAT-011,SUP-10,Crankshaft,Engine Assembly,2026-11-18,2026-11-17,On Time,synthetic
+DEL-0046,MAT-012,SUP-01,Gasket Kit,Engine Assembly,2026-11-01,2026-11-01,On Time,synthetic
+DEL-0047,MAT-012,SUP-01,Gasket Kit,Engine Assembly,2026-12-18,2026-12-18,On Time,synthetic
+DEL-0048,MAT-012,SUP-01,Gasket Kit,Engine Assembly,2026-11-09,2026-11-08,On Time,synthetic
+DEL-0049,MAT-012,SUP-01,Gasket Kit,Engine Assembly,2026-11-07,2026-11-07,On Time,synthetic
+DEL-0050,MAT-013,SUP-07,Chassis Frame,Chassis,2026-11-18,2026-11-18,On Time,synthetic
+DEL-0051,MAT-013,SUP-07,Chassis Frame,Chassis,2026-11-02,2026-11-02,On Time,synthetic
+DEL-0052,MAT-013,SUP-07,Chassis Frame,Chassis,2026-12-23,2026-12-31,Delayed,synthetic
+DEL-0053,MAT-013,SUP-07,Chassis Frame,Chassis,2026-12-08,2026-12-08,On Time,synthetic
+DEL-0054,MAT-013,SUP-07,Chassis Frame,Chassis,2026-12-06,2026-12-05,On Time,synthetic
+DEL-0055,MAT-014,SUP-12,Suspension Kit,Chassis,2026-12-24,2026-12-24,On Time,synthetic
+DEL-0056,MAT-014,SUP-12,Suspension Kit,Chassis,2026-11-07,2026-11-06,On Time,synthetic
+DEL-0057,MAT-014,SUP-12,Suspension Kit,Chassis,2026-11-11,2026-11-10,On Time,synthetic
+DEL-0058,MAT-014,SUP-12,Suspension Kit,Chassis,2026-12-04,2026-12-04,On Time,synthetic
+DEL-0059,MAT-015,SUP-04,Brake Assembly,Chassis,2026-12-18,2026-12-24,Delayed,synthetic
+DEL-0060,MAT-015,SUP-04,Brake Assembly,Chassis,2026-11-02,2026-11-01,On Time,synthetic
+DEL-0061,MAT-015,SUP-04,Brake Assembly,Chassis,2026-11-07,2026-11-07,On Time,synthetic
+DEL-0062,MAT-015,SUP-04,Brake Assembly,Chassis,2026-11-08,2026-11-07,On Time,synthetic
+DEL-0063,MAT-015,SUP-04,Brake Assembly,Chassis,2026-11-18,2026-11-18,On Time,synthetic
+DEL-0064,MAT-016,SUP-04,Axle Assembly,Chassis,2026-11-04,2026-11-03,On Time,synthetic
+DEL-0065,MAT-016,SUP-04,Axle Assembly,Chassis,2026-11-22,2026-11-28,Delayed,synthetic
+DEL-0066,MAT-016,SUP-04,Axle Assembly,Chassis,2026-12-20,2026-12-28,Delayed,synthetic
+DEL-0067,MAT-017,SUP-11,Wiring Harness,Electrical,2026-11-24,2026-11-24,On Time,synthetic
+DEL-0068,MAT-017,SUP-11,Wiring Harness,Electrical,2026-12-13,2026-12-12,On Time,synthetic
+DEL-0069,MAT-017,SUP-11,Wiring Harness,Electrical,2026-11-14,2026-11-13,On Time,synthetic
+DEL-0070,MAT-017,SUP-11,Wiring Harness,Electrical,2026-12-05,2026-12-04,On Time,synthetic
+DEL-0071,MAT-018,SUP-01,ECU Module,Electrical,2026-11-10,2026-11-10,On Time,synthetic
+DEL-0072,MAT-018,SUP-01,ECU Module,Electrical,2026-11-05,2026-11-05,On Time,synthetic
+DEL-0073,MAT-018,SUP-01,ECU Module,Electrical,2026-11-01,2026-10-31,On Time,synthetic
+DEL-0074,MAT-019,SUP-05,Battery Pack,Electrical,2026-11-06,2026-11-06,On Time,synthetic
+DEL-0075,MAT-019,SUP-05,Battery Pack,Electrical,2026-12-15,2026-12-14,On Time,synthetic
+DEL-0076,MAT-019,SUP-05,Battery Pack,Electrical,2026-11-02,2026-11-04,Delayed,synthetic
+DEL-0077,MAT-019,SUP-05,Battery Pack,Electrical,2026-11-17,2026-11-16,On Time,synthetic
+DEL-0078,MAT-019,SUP-05,Battery Pack,Electrical,2026-11-28,2026-11-27,On Time,synthetic
+DEL-0079,MAT-020,SUP-06,Sensor Kit,Electrical,2026-11-24,2026-11-23,On Time,synthetic
+DEL-0080,MAT-020,SUP-06,Sensor Kit,Electrical,2026-11-16,2026-11-16,On Time,synthetic
+DEL-0081,MAT-020,SUP-06,Sensor Kit,Electrical,2026-12-01,2026-11-30,On Time,synthetic
+DEL-0082,MAT-020,SUP-06,Sensor Kit,Electrical,2026-11-28,2026-11-28,On Time,synthetic
+DEL-0083,MAT-021,SUP-10,Seat Assembly,Final Assembly,2026-12-08,2026-12-08,On Time,synthetic
+DEL-0084,MAT-021,SUP-10,Seat Assembly,Final Assembly,2026-12-28,,Pending,synthetic
+DEL-0085,MAT-021,SUP-10,Seat Assembly,Final Assembly,2026-11-08,2026-11-08,On Time,synthetic
+DEL-0086,MAT-022,SUP-02,Dashboard Module,Final Assembly,2026-11-03,2026-11-02,On Time,synthetic
+DEL-0087,MAT-022,SUP-02,Dashboard Module,Final Assembly,2026-12-12,2026-12-11,On Time,synthetic
+DEL-0088,MAT-022,SUP-02,Dashboard Module,Final Assembly,2026-12-30,,Pending,synthetic
+DEL-0089,MAT-023,SUP-06,Tyre Set,Final Assembly,2026-12-26,2026-12-30,Delayed,synthetic
+DEL-0090,MAT-023,SUP-06,Tyre Set,Final Assembly,2026-12-28,,Pending,synthetic
+DEL-0091,MAT-023,SUP-06,Tyre Set,Final Assembly,2026-12-23,2026-12-23,On Time,synthetic
+DEL-0092,MAT-023,SUP-06,Tyre Set,Final Assembly,2026-12-10,2026-12-10,On Time,synthetic
+DEL-0093,MAT-024,SUP-02,Glass Kit,Final Assembly,2026-11-01,2026-10-31,On Time,synthetic
+DEL-0094,MAT-024,SUP-02,Glass Kit,Final Assembly,2026-11-24,2026-11-23,On Time,synthetic
+DEL-0095,MAT-024,SUP-02,Glass Kit,Final Assembly,2026-11-28,2026-11-28,On Time,synthetic
+DEL-0096,MAT-024,SUP-02,Glass Kit,Final Assembly,2026-12-26,,Pending,synthetic
+DEL-0097,MAT-024,SUP-02,Glass Kit,Final Assembly,2026-12-07,2026-12-07,On Time,synthetic

@@ -1,0 +1,181 @@
+order_id,customer,product,quantity,priority,planned_start_date,planned_delivery_date,order_status,key_material_id,data_source
+ORD-0001,Coastal Car Mart,SUV,244,Medium,2026-11-22,2026-12-14,Completed,MAT-024,synthetic
+ORD-0002,Highway Rentals,Pickup,137,High,2026-12-02,2026-12-12,Delayed,MAT-003,synthetic
+ORD-0003,Highway Rentals,SUV,79,Low,2026-11-15,2026-12-08,Completed,MAT-018,synthetic
+ORD-0004,Sunrise Motors,Pickup,103,High,2026-11-01,2026-11-15,Completed,MAT-018,synthetic
+ORD-0005,Sunrise Motors,SUV,26,Medium,2026-10-27,2026-11-19,Completed,MAT-024,synthetic
+ORD-0006,Northern Auto Group,Pickup,227,Low,2026-11-18,2026-12-14,Completed,MAT-023,synthetic
+ORD-0007,Metro Auto Dealers,Pickup,61,High,2026-11-16,2026-12-03,Completed,MAT-012,synthetic
+ORD-0008,Sunrise Motors,Pickup,177,Medium,2026-11-15,2026-12-08,Delayed,MAT-002,synthetic
+ORD-0009,Sunrise Motors,Electric SUV,59,High,2026-11-10,2026-11-29,Completed,MAT-017,synthetic
+ORD-0010,Coastal Car Mart,Hatchback,231,Critical,2026-11-17,2026-11-26,Completed,MAT-024,synthetic
+ORD-0011,Metro Auto Dealers,Pickup,112,Medium,2026-12-22,2027-01-08,Delayed,MAT-016,synthetic
+ORD-0012,Highway Rentals,SUV,173,Low,2027-01-02,2027-01-14,Scheduled,MAT-006,synthetic
+ORD-0013,Coastal Car Mart,SUV,134,Medium,2026-11-16,2026-12-05,Completed,MAT-004,synthetic
+ORD-0014,Urban Mobility Co,SUV,167,High,2026-11-13,2026-12-11,Completed,MAT-024,synthetic
+ORD-0015,Northern Auto Group,SUV,103,Low,2026-10-28,2026-11-12,Completed,MAT-006,synthetic
+ORD-0016,Northern Auto Group,Electric SUV,166,Low,2027-01-02,2027-01-18,Scheduled,MAT-012,synthetic
+ORD-0017,Northern Auto Group,SUV,158,High,2026-11-16,2026-12-07,Completed,MAT-011,synthetic
+ORD-0018,Northern Auto Group,Hatchback,228,High,2026-11-30,2026-12-25,Completed,MAT-022,synthetic
+ORD-0019,Urban Mobility Co,Electric SUV,80,Low,2026-11-04,2026-11-15,Completed,MAT-002,synthetic
+ORD-0020,Urban Mobility Co,Electric SUV,189,Low,2026-11-28,2026-12-20,Completed,MAT-023,synthetic
+ORD-0021,Urban Mobility Co,SUV,250,Medium,2026-12-18,2027-01-16,In Production,MAT-005,synthetic
+ORD-0022,Northern Auto Group,Pickup,249,High,2026-12-03,2026-12-27,Scheduled,MAT-007,synthetic
+ORD-0023,GreenDrive EV Hub,Sedan,131,High,2026-10-29,2026-11-11,Completed,MAT-016,synthetic
+ORD-0024,Highway Rentals,Pickup,21,High,2026-11-01,2026-11-28,Completed,MAT-002,synthetic
+ORD-0025,Highway Rentals,Electric SUV,90,High,2026-11-28,2026-12-16,Completed,MAT-020,synthetic
+ORD-0026,Urban Mobility Co,Sedan,114,High,2026-11-14,2026-12-01,Completed,MAT-022,synthetic
+ORD-0027,Sunrise Motors,Electric SUV,243,Low,2026-11-26,2026-12-22,Completed,MAT-012,synthetic
+ORD-0028,GreenDrive EV Hub,Hatchback,98,Critical,2026-12-31,2027-01-14,Scheduled,MAT-014,synthetic
+ORD-0029,Urban Mobility Co,SUV,162,Low,2026-11-10,2026-12-06,Completed,MAT-022,synthetic
+ORD-0030,Coastal Car Mart,SUV,39,High,2026-11-07,2026-12-01,Completed,MAT-007,synthetic
+ORD-0031,Sunrise Motors,Sedan,32,Low,2026-11-02,2026-11-25,Delayed,MAT-023,synthetic
+ORD-0032,Urban Mobility Co,Electric SUV,103,Low,2026-11-03,2026-12-01,Completed,MAT-019,synthetic
+ORD-0033,Highway Rentals,SUV,69,High,2026-11-04,2026-11-19,Completed,MAT-004,synthetic
+ORD-0034,Sunrise Motors,Pickup,173,Low,2026-12-06,2027-01-04,In Production,MAT-016,synthetic
+ORD-0035,Metro Auto Dealers,Electric SUV,47,Medium,2026-12-15,2027-01-06,In Production,MAT-021,synthetic
+ORD-0036,Metro Auto Dealers,Pickup,205,Medium,2026-12-20,2027-01-14,In Production,MAT-024,synthetic
+ORD-0037,Metro Auto Dealers,Pickup,97,Low,2026-12-13,2027-01-03,Scheduled,MAT-005,synthetic
+ORD-0038,Northern Auto Group,Sedan,68,Low,2026-12-09,2026-12-23,Completed,MAT-022,synthetic
+ORD-0039,GreenDrive EV Hub,Pickup,150,Critical,2026-12-20,2027-01-12,In Production,MAT-006,synthetic
+ORD-0040,Highway Rentals,Hatchback,39,Medium,2026-12-03,2026-12-14,Completed,MAT-021,synthetic
+ORD-0041,Sunrise Motors,Pickup,67,Medium,2026-12-28,2027-01-24,Scheduled,MAT-014,synthetic
+ORD-0042,GreenDrive EV Hub,Pickup,171,Low,2026-11-27,2026-12-10,Completed,MAT-021,synthetic
+ORD-0043,Metro Auto Dealers,Electric SUV,196,Medium,2026-10-23,2026-11-06,Completed,MAT-010,synthetic
+ORD-0044,Northern Auto Group,Hatchback,157,Medium,2026-12-06,2026-12-16,Completed,MAT-023,synthetic
+ORD-0045,GreenDrive EV Hub,SUV,84,Medium,2026-12-21,2027-01-13,In Production,MAT-024,synthetic
+ORD-0046,Urban Mobility Co,SUV,106,Low,2026-12-13,2027-01-09,In Production,MAT-020,synthetic
+ORD-0047,Urban Mobility Co,Pickup,237,Medium,2026-11-23,2026-12-21,Completed,MAT-022,synthetic
+ORD-0048,Northern Auto Group,Sedan,91,Low,2026-10-27,2026-11-21,Completed,MAT-012,synthetic
+ORD-0049,GreenDrive EV Hub,Sedan,117,Medium,2026-11-22,2026-12-08,Completed,MAT-006,synthetic
+ORD-0050,Urban Mobility Co,Electric SUV,146,High,2026-11-06,2026-11-14,Completed,MAT-024,synthetic
+ORD-0051,Sunrise Motors,Hatchback,139,Medium,2026-11-25,2026-12-02,Delayed,MAT-003,synthetic
+ORD-0052,GreenDrive EV Hub,Hatchback,233,High,2026-11-07,2026-11-30,Completed,MAT-020,synthetic
+ORD-0053,GreenDrive EV Hub,Pickup,67,Medium,2026-12-05,2027-01-03,In Production,MAT-018,synthetic
+ORD-0054,Northern Auto Group,Pickup,214,Critical,2026-11-07,2026-11-26,Completed,MAT-021,synthetic
+ORD-0055,Sunrise Motors,Pickup,214,High,2026-11-29,2026-12-10,Delayed,MAT-018,synthetic
+ORD-0056,Sunrise Motors,Electric SUV,109,Medium,2026-12-06,2026-12-28,In Production,MAT-020,synthetic
+ORD-0057,Sunrise Motors,SUV,147,Medium,2026-11-02,2026-11-11,Completed,MAT-002,synthetic
+ORD-0058,Northern Auto Group,Sedan,185,Low,2026-11-26,2026-12-07,Completed,MAT-024,synthetic
+ORD-0059,Northern Auto Group,Electric SUV,157,High,2026-12-29,2027-01-24,Delayed,MAT-015,synthetic
+ORD-0060,Coastal Car Mart,Sedan,259,Medium,2026-11-22,2026-12-08,Delayed,MAT-023,synthetic
+ORD-0061,GreenDrive EV Hub,Electric SUV,196,High,2026-11-19,2026-12-16,Delayed,MAT-019,synthetic
+ORD-0062,Highway Rentals,Hatchback,201,Medium,2026-12-14,2027-01-05,In Production,MAT-014,synthetic
+ORD-0063,FleetLine Logistics,Pickup,84,High,2026-12-07,2026-12-21,Completed,MAT-008,synthetic
+ORD-0064,Highway Rentals,Pickup,169,Low,2026-11-27,2026-12-20,Completed,MAT-019,synthetic
+ORD-0065,FleetLine Logistics,Electric SUV,197,Critical,2026-11-03,2026-11-23,Completed,MAT-022,synthetic
+ORD-0066,FleetLine Logistics,Electric SUV,22,High,2026-12-10,2026-12-21,Completed,MAT-002,synthetic
+ORD-0067,Coastal Car Mart,Hatchback,107,Medium,2027-01-02,2027-01-27,Scheduled,MAT-006,synthetic
+ORD-0068,FleetLine Logistics,Sedan,29,Medium,2026-11-23,2026-12-11,Completed,MAT-010,synthetic
+ORD-0069,Coastal Car Mart,Hatchback,83,Medium,2026-11-29,2026-12-17,Completed,MAT-022,synthetic
+ORD-0070,Sunrise Motors,Electric SUV,115,Low,2026-10-26,2026-11-20,Completed,MAT-004,synthetic
+ORD-0071,Metro Auto Dealers,Sedan,126,High,2026-11-04,2026-12-02,Completed,MAT-024,synthetic
+ORD-0072,Metro Auto Dealers,Pickup,242,Medium,2026-12-10,2027-01-03,In Production,MAT-006,synthetic
+ORD-0073,GreenDrive EV Hub,SUV,157,Medium,2026-12-02,2026-12-25,Completed,MAT-002,synthetic
+ORD-0074,Sunrise Motors,SUV,181,High,2026-11-17,2026-12-16,Completed,MAT-020,synthetic
+ORD-0075,Metro Auto Dealers,Sedan,94,High,2026-12-12,2026-12-31,In Production,MAT-022,synthetic
+ORD-0076,Highway Rentals,Hatchback,238,Low,2026-11-25,2026-12-17,Delayed,MAT-007,synthetic
+ORD-0077,Highway Rentals,SUV,244,Low,2026-10-24,2026-11-10,Delayed,MAT-001,synthetic
+ORD-0078,Sunrise Motors,Hatchback,191,Low,2026-12-11,2027-01-04,In Production,MAT-007,synthetic
+ORD-0079,FleetLine Logistics,Sedan,81,Critical,2026-12-11,2026-12-19,Completed,MAT-006,synthetic
+ORD-0080,Sunrise Motors,SUV,68,Critical,2026-10-29,2026-11-07,Completed,MAT-004,synthetic
+ORD-0081,FleetLine Logistics,Electric SUV,134,Medium,2026-11-09,2026-12-08,Completed,MAT-012,synthetic
+ORD-0082,GreenDrive EV Hub,Hatchback,182,High,2026-11-11,2026-11-20,Completed,MAT-021,synthetic
+ORD-0083,Highway Rentals,Hatchback,172,Critical,2026-12-07,2026-12-19,Delayed,MAT-016,synthetic
+ORD-0084,Metro Auto Dealers,Pickup,81,Critical,2026-12-06,2027-01-01,In Production,MAT-022,synthetic
+ORD-0085,Sunrise Motors,Sedan,255,Low,2026-10-28,2026-11-10,Completed,MAT-021,synthetic
+ORD-0086,Sunrise Motors,Hatchback,47,Critical,2026-11-20,2026-12-19,Delayed,MAT-015,synthetic
+ORD-0087,GreenDrive EV Hub,Electric SUV,242,Critical,2026-10-22,2026-10-29,Delayed,MAT-024,synthetic
+ORD-0088,Coastal Car Mart,Pickup,53,High,2026-12-20,2027-01-04,Scheduled,MAT-004,synthetic
+ORD-0089,GreenDrive EV Hub,SUV,26,Critical,2026-12-31,2027-01-15,Scheduled,MAT-001,synthetic
+ORD-0090,Metro Auto Dealers,Sedan,29,Critical,2026-11-14,2026-12-01,Completed,MAT-007,synthetic
+ORD-0091,Highway Rentals,Pickup,247,Medium,2026-11-06,2026-11-27,Completed,MAT-021,synthetic
+ORD-0092,Coastal Car Mart,Pickup,28,Critical,2026-11-20,2026-12-10,Completed,MAT-024,synthetic
+ORD-0093,Coastal Car Mart,Hatchback,23,High,2026-11-22,2026-12-19,Completed,MAT-024,synthetic
+ORD-0094,FleetLine Logistics,Pickup,122,High,2026-12-18,2027-01-14,In Production,MAT-018,synthetic
+ORD-0095,Highway Rentals,Hatchback,101,High,2026-12-24,2027-01-18,Scheduled,MAT-005,synthetic
+ORD-0096,FleetLine Logistics,Electric SUV,129,Low,2026-11-14,2026-12-08,Completed,MAT-023,synthetic
+ORD-0097,Coastal Car Mart,Pickup,148,Low,2026-11-03,2026-12-01,Completed,MAT-022,synthetic
+ORD-0098,GreenDrive EV Hub,Electric SUV,245,Medium,2026-12-02,2026-12-25,Delayed,MAT-021,synthetic
+ORD-0099,Metro Auto Dealers,Electric SUV,208,Medium,2026-12-11,2026-12-29,Delayed,MAT-023,synthetic
+ORD-0100,Coastal Car Mart,Electric SUV,32,High,2026-12-13,2027-01-10,In Production,MAT-006,synthetic
+ORD-0101,Urban Mobility Co,Hatchback,254,High,2026-11-16,2026-12-01,Completed,MAT-005,synthetic
+ORD-0102,Sunrise Motors,SUV,254,Medium,2026-11-21,2026-12-10,Completed,MAT-022,synthetic
+ORD-0103,Urban Mobility Co,Pickup,60,Medium,2027-01-02,2027-01-26,Scheduled,MAT-024,synthetic
+ORD-0104,Highway Rentals,Pickup,237,Critical,2026-11-03,2026-12-02,Delayed,MAT-015,synthetic
+ORD-0105,FleetLine Logistics,Electric SUV,133,High,2026-12-19,2027-01-12,Scheduled,MAT-007,synthetic
+ORD-0106,Highway Rentals,Sedan,166,Medium,2026-12-19,2027-01-16,In Production,MAT-008,synthetic
+ORD-0107,Highway Rentals,Pickup,144,Critical,2026-11-06,2026-12-03,Completed,MAT-024,synthetic
+ORD-0108,FleetLine Logistics,SUV,210,High,2026-11-29,2026-12-25,Completed,MAT-021,synthetic
+ORD-0109,Highway Rentals,Pickup,117,Low,2026-12-09,2026-12-24,Completed,MAT-007,synthetic
+ORD-0110,GreenDrive EV Hub,Sedan,114,Medium,2026-12-30,2027-01-11,Delayed,MAT-003,synthetic
+ORD-0111,Northern Auto Group,Pickup,77,Low,2026-11-06,2026-11-15,Completed,MAT-013,synthetic
+ORD-0112,GreenDrive EV Hub,Pickup,27,Medium,2026-12-28,2027-01-18,Delayed,MAT-008,synthetic
+ORD-0113,GreenDrive EV Hub,Pickup,101,Medium,2026-12-02,2026-12-17,Completed,MAT-015,synthetic
+ORD-0114,Sunrise Motors,Sedan,70,Low,2026-11-10,2026-11-22,Completed,MAT-004,synthetic
+ORD-0115,Highway Rentals,Hatchback,129,Low,2026-12-15,2027-01-08,In Production,MAT-009,synthetic
+ORD-0116,Northern Auto Group,SUV,248,Low,2026-12-19,2027-01-14,Delayed,MAT-008,synthetic
+ORD-0117,Highway Rentals,Hatchback,207,Medium,2026-11-17,2026-11-27,Completed,MAT-015,synthetic
+ORD-0118,FleetLine Logistics,Electric SUV,147,High,2026-10-27,2026-11-21,Completed,MAT-008,synthetic
+ORD-0119,GreenDrive EV Hub,Sedan,150,Medium,2026-10-24,2026-11-10,Completed,MAT-011,synthetic
+ORD-0120,Metro Auto Dealers,Hatchback,187,Medium,2026-11-07,2026-12-02,Completed,MAT-013,synthetic
+ORD-0121,Northern Auto Group,Pickup,126,Medium,2026-12-02,2026-12-27,Scheduled,MAT-020,synthetic
+ORD-0122,Coastal Car Mart,Pickup,160,Low,2026-10-25,2026-11-21,Completed,MAT-024,synthetic
+ORD-0123,Coastal Car Mart,SUV,196,Medium,2026-12-22,2027-01-06,Delayed,MAT-023,synthetic
+ORD-0124,Northern Auto Group,SUV,220,Medium,2026-11-12,2026-11-19,Completed,MAT-017,synthetic
+ORD-0125,FleetLine Logistics,SUV,79,Low,2026-11-23,2026-12-01,Completed,MAT-023,synthetic
+ORD-0126,Metro Auto Dealers,SUV,127,High,2026-12-25,2027-01-10,In Production,MAT-002,synthetic
+ORD-0127,Urban Mobility Co,Sedan,119,Medium,2026-11-05,2026-11-18,Completed,MAT-011,synthetic
+ORD-0128,FleetLine Logistics,SUV,240,Medium,2026-11-24,2026-12-16,Completed,MAT-020,synthetic
+ORD-0129,Sunrise Motors,SUV,225,Medium,2026-10-23,2026-11-10,Completed,MAT-001,synthetic
+ORD-0130,Northern Auto Group,Electric SUV,233,Medium,2026-10-26,2026-11-07,Completed,MAT-021,synthetic
+ORD-0131,Highway Rentals,SUV,231,Medium,2026-12-07,2027-01-01,In Production,MAT-006,synthetic
+ORD-0132,Urban Mobility Co,Pickup,90,Low,2026-12-11,2026-12-25,Delayed,MAT-023,synthetic
+ORD-0133,FleetLine Logistics,SUV,165,Medium,2026-12-11,2027-01-03,In Production,MAT-004,synthetic
+ORD-0134,Northern Auto Group,Hatchback,183,High,2026-11-17,2026-12-16,Completed,MAT-009,synthetic
+ORD-0135,Coastal Car Mart,Electric SUV,156,Medium,2026-11-22,2026-12-04,Completed,MAT-024,synthetic
+ORD-0136,FleetLine Logistics,Electric SUV,158,Critical,2026-11-20,2026-12-15,Completed,MAT-002,synthetic
+ORD-0137,FleetLine Logistics,SUV,100,Medium,2026-11-21,2026-12-13,Delayed,MAT-013,synthetic
+ORD-0138,GreenDrive EV Hub,Electric SUV,94,High,2026-11-15,2026-12-09,Completed,MAT-006,synthetic
+ORD-0139,Northern Auto Group,Hatchback,182,Medium,2026-11-24,2026-12-14,Completed,MAT-023,synthetic
+ORD-0140,Sunrise Motors,Pickup,30,Medium,2026-11-24,2026-12-05,Completed,MAT-016,synthetic
+ORD-0141,GreenDrive EV Hub,Sedan,29,High,2026-12-27,2027-01-14,In Production,MAT-004,synthetic
+ORD-0142,Northern Auto Group,Pickup,200,Low,2026-10-25,2026-11-18,Completed,MAT-014,synthetic
+ORD-0143,Urban Mobility Co,Pickup,199,Low,2026-10-28,2026-11-21,Delayed,MAT-009,synthetic
+ORD-0144,Coastal Car Mart,Pickup,225,Low,2026-12-11,2027-01-02,In Production,MAT-021,synthetic
+ORD-0145,Sunrise Motors,Hatchback,28,High,2026-12-30,2027-01-08,Scheduled,MAT-015,synthetic
+ORD-0146,GreenDrive EV Hub,Hatchback,44,High,2026-11-24,2026-12-01,Completed,MAT-006,synthetic
+ORD-0147,Coastal Car Mart,Sedan,107,High,2026-12-18,2026-12-31,In Production,MAT-003,synthetic
+ORD-0148,Coastal Car Mart,Pickup,187,Medium,2026-11-21,2026-11-30,Completed,MAT-001,synthetic
+ORD-0149,GreenDrive EV Hub,SUV,203,Medium,2026-11-04,2026-11-12,Completed,MAT-023,synthetic
+ORD-0150,Coastal Car Mart,SUV,114,Critical,2026-12-19,2027-01-16,Delayed,MAT-015,synthetic
+ORD-0151,GreenDrive EV Hub,Pickup,24,Medium,2026-12-30,2027-01-25,In Production,MAT-011,synthetic
+ORD-0152,Highway Rentals,Electric SUV,240,Critical,2026-11-22,2026-12-19,Completed,MAT-022,synthetic
+ORD-0153,Northern Auto Group,Pickup,94,High,2026-12-20,2027-01-17,Scheduled,MAT-008,synthetic
+ORD-0154,Sunrise Motors,Electric SUV,39,Low,2026-10-27,2026-11-22,Completed,MAT-002,synthetic
+ORD-0155,Urban Mobility Co,Electric SUV,210,Medium,2026-11-06,2026-11-28,Delayed,MAT-005,synthetic
+ORD-0156,Metro Auto Dealers,Hatchback,32,Medium,2026-11-09,2026-11-30,Completed,MAT-005,synthetic
+ORD-0157,Sunrise Motors,Pickup,253,Medium,2026-10-28,2026-11-18,Completed,MAT-001,synthetic
+ORD-0158,Northern Auto Group,Hatchback,52,Critical,2026-11-28,2026-12-18,Completed,MAT-004,synthetic
+ORD-0159,Metro Auto Dealers,Electric SUV,252,High,2026-11-23,2026-12-20,Completed,MAT-015,synthetic
+ORD-0160,Coastal Car Mart,Electric SUV,215,Medium,2026-12-04,2026-12-30,Delayed,MAT-015,synthetic
+ORD-0161,Northern Auto Group,SUV,189,Medium,2026-11-14,2026-12-12,Completed,MAT-024,synthetic
+ORD-0162,Urban Mobility Co,Electric SUV,54,Medium,2026-11-26,2026-12-06,Completed,MAT-019,synthetic
+ORD-0163,GreenDrive EV Hub,Electric SUV,112,Low,2026-11-19,2026-11-26,Completed,MAT-014,synthetic
+ORD-0164,Coastal Car Mart,Sedan,183,High,2026-11-09,2026-12-03,Completed,MAT-022,synthetic
+ORD-0165,Coastal Car Mart,Sedan,184,High,2026-11-19,2026-12-06,Completed,MAT-008,synthetic
+ORD-0166,Coastal Car Mart,Sedan,201,Critical,2026-12-05,2026-12-29,In Production,MAT-002,synthetic
+ORD-0167,Highway Rentals,Electric SUV,215,Low,2026-11-04,2026-11-23,Completed,MAT-023,synthetic
+ORD-0168,GreenDrive EV Hub,Sedan,102,Medium,2026-10-30,2026-11-13,Completed,MAT-024,synthetic
+ORD-0169,Coastal Car Mart,Electric SUV,29,Medium,2027-01-02,2027-01-21,Scheduled,MAT-022,synthetic
+ORD-0170,Sunrise Motors,Pickup,24,Medium,2026-12-19,2027-01-12,Scheduled,MAT-016,synthetic
+ORD-0171,Sunrise Motors,Electric SUV,153,High,2026-11-13,2026-12-12,Completed,MAT-017,synthetic
+ORD-0172,Highway Rentals,SUV,143,High,2026-12-03,2026-12-15,Completed,MAT-018,synthetic
+ORD-0173,Coastal Car Mart,Hatchback,159,Critical,2026-12-08,2026-12-19,Completed,MAT-004,synthetic
+ORD-0174,Metro Auto Dealers,Pickup,192,High,2026-12-18,2027-01-05,In Production,MAT-007,synthetic
+ORD-0175,GreenDrive EV Hub,Sedan,54,Medium,2026-12-11,2026-12-26,Delayed,MAT-012,synthetic
+ORD-0176,Metro Auto Dealers,Pickup,30,Low,2026-12-17,2027-01-02,In Production,MAT-010,synthetic
+ORD-0177,GreenDrive EV Hub,SUV,232,Critical,2026-12-04,2026-12-30,Delayed,MAT-009,synthetic
+ORD-0178,Coastal Car Mart,SUV,91,High,2026-11-08,2026-12-07,Completed,MAT-012,synthetic
+ORD-0179,Coastal Car Mart,Hatchback,200,Critical,2026-12-30,2027-01-26,In Production,MAT-016,synthetic
+ORD-0180,GreenDrive EV Hub,SUV,156,High,2026-12-26,2027-01-18,In Production,MAT-021,synthetic
